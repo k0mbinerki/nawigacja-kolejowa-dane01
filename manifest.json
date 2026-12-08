@@ -1,0 +1,120 @@
+{
+  "data_przygotowania": "2026-12-08",
+  "drive": {
+    "folder_glowny_id": "1R1JdJtQdPkBT3Ins2OXO0KFT_kzSD0HB",
+    "folder_pakiety_id": "1ak0eoYAJF39abrxF5ftRJg_rGKdrlo8_",
+    "folder_wrzutka_id": "1NUf0pQmCNYbBWxoAIHdfjqfORNpd0vAh",
+    "manifest_file_id": "1pZ44xhUrAlJvrNitiaHtfREHPKxpVL1U",
+    "manifest_link_pobierania": "https://drive.google.com/uc?export=download&id=1pZ44xhUrAlJvrNitiaHtfREHPKxpVL1U",
+    "udostepnienie": "Tylko folder magazynu: każdy, kto ma link, może wyświetlać (reader)."
+  },
+  "kolektor": {
+    "opis": "Automatyczny kolektor (cron codziennie o 04:00 Europe/Warsaw) sprawdza: portalwos.pl (API WordPressa — nowe poprawki Dodatku 2 dla wszystkich IZ), stronę Regulaminu sieci PLK (nowa zmiana załącznika 2.1), mkuran.pl (nowa wersja feeda GTFS) oraz folder „wrzutka” na Drive. Porównuje pakiety na Drive z najświeższymi danymi (sumy kontrolne wobec manifestu) i podmienia każdy przestarzały dokument; manifest aktualizowany w magazynie i w projekcie tylko, gdy coś się zmieniło.",
+    "skrypt": "~/workspace/goals/railway-navigation-app-for-train-drivers/hidden_files/kolektor.py"
+  },
+  "magazyn": "Nawigacja kolejowa — dane aplikacji",
+  "opis": "Magazyn pakietów danych aplikacji nawigacji kolejowej. Folder na Google Drive Michala, udostępniony tylko do odczytu przez link (dane pochodzą wyłącznie ze źródeł publicznych). Aplikacja docelowo czyta ten manifest i pakiety z folderu „pakiety”; nowe pliki od Michala trafiają do folderu „wrzutka” i przetwarza je kolektor.",
+  "pakiety": [
+    {
+      "data_pobrania": "2026-12-07",
+      "data_publikacji_do_magazynu": "2026-12-08",
+      "drive_file_id": "1OQiWb_7knLVc7GBkNfVeaI73OsX3QmtN",
+      "drive_link_pobierania": "https://drive.google.com/uc?export=download&id=1OQiWb_7knLVc7GBkNfVeaI73OsX3QmtN",
+      "edycja_danych": "stan na 13.12.2026",
+      "folder": "pakiety",
+      "plik": "predkosci-drogowe-cala-siec.json",
+      "rodzaj": "Prędkości drogowe — cała sieć PLK",
+      "rozmiar_bajtow": 879914,
+      "sha256": "6da749237ee115636aa0c22c628504e76c5eeaf9c4f96d29bcdcef28f567fe69",
+      "zawartosc": "780 linii, 6485 odcinków; per odcinek: linia, km od–do, tor 1 / tor 2, Vmax osobno dla EZT i składów wagonowych.",
+      "zrodlo": "Regulamin sieci 2026/2027, załącznik 2.1 „Wykaz maksymalnych prędkości” (PLK), zmiana 27, data wydruku 19.11.2026"
+    },
+    {
+      "data_pobrania": "2026-12-07",
+      "data_publikacji_do_magazynu": "2026-12-08",
+      "drive_file_id": "12mVdzyR4Zqm3H9aQ6CwIq6a4iB55_Rwm",
+      "drive_link_pobierania": "https://drive.google.com/uc?export=download&id=12mVdzyR4Zqm3H9aQ6CwIq6a4iB55_Rwm",
+      "edycja_danych": "ważna 30.08.2026 – 12.12.2026",
+      "folder": "pakiety",
+      "plik": "wos-prawdziwy-katowice-warszawa.json",
+      "rodzaj": "WOS (Dodatek 2) — zwolnienia stałe, korytarz pilota Katowice — Warszawa przez CMK",
+      "rozmiar_bajtow": 9851,
+      "sha256": "ee91ae90a88da848652e35d82478b93086e0e0e18dd7794945013ff7415e4944",
+      "uwaga": "Na portalwos.pl wykryto nowsze poprawki tej samej edycji (Warszawa popr. 12 z 3.12.2026, Lublin popr. 9 z 28.11.2026, Sosnowiec popr. 19 z 2.12.2026) — pakiet NIE został o nie zaktualizowany. Od 13.12.2026 obowiązuje nowa edycja Dodatku 2; po tej dacie ten pakiet jest nieaktualny.",
+      "zawartosc": "11 zwolnień stałych, wszystkie na linii 1 w pierwszych ~11 km za Katowicami; na CMK i odcinku Grodzisk — Warszawa zwolnień stałych brak.",
+      "zrodlo": "portalwos.pl — Dodatek 2: IZ Warszawa popr. 3, IZ Lublin popr. 2, IZ Sosnowiec popr. 7"
+    },
+    {
+      "data_pobrania": "2026-12-08",
+      "data_publikacji_do_magazynu": "2026-12-08",
+      "drive_file_id": "1ua3nuquc8f1MOryge0oC03DtDdDyD33C",
+      "drive_link_pobierania": "https://drive.google.com/uc?export=download&id=1ua3nuquc8f1MOryge0oC03DtDdDyD33C",
+      "edycja_danych": "feed z 2026-12-08, ważność 2026-12-08 – 2027-01-07",
+      "folder": "pakiety",
+      "plik": "rozklady-gtfs-kompakt.json",
+      "rodzaj": "Rozkłady jazdy — wszystkie pociągi pasażerskie (wersja kompaktowa do aplikacji)",
+      "rozmiar_bajtow": 8098097,
+      "sha256": "378d74e70d96e476c6f443260f0c488f2abf9d12a245d33dfee96c8250e61e29",
+      "uwaga": "2026-12-08: pakiet przebudowany z normalizacją przejścia przez północ (+1440 min w obrębie kursu, aż czasy przystanków są niemalejące). Naprawia kurs PR 5187 (Berlin-Lichtenberg → Kostrzyn), którego czasy po północy feed GTFS zapisał bez +1440 (Herrensee było 1,0/1,5 zamiast 1441/1441,5). Po przebudowie wszystkie 17 318 kursów ma niemalejące czasy; liczby pociągów, kursów i stacji bez zmian.",
+      "zawartosc": "11 316 numerów pociągów, 17 318 kursów, 3172 stacje; postoje z godzinami i kilometrażem od stacji początkowej kursu.",
+      "zrodlo": "GTFS „Polish Trains” (mkuran.pl), budowany z PLK Otwarte Dane; 13 przewoźników"
+    },
+    {
+      "data_pobrania": "2026-12-08",
+      "data_publikacji_do_magazynu": "2026-12-08",
+      "drive_file_id": "1FLZNM4FbJ823TViMjxfbB8T3h1cXaqS5",
+      "drive_link_pobierania": "https://drive.google.com/uc?export=download&id=1FLZNM4FbJ823TViMjxfbB8T3h1cXaqS5",
+      "edycja_danych": "rozkład od 13.12.2026 — brak godzin (status)",
+      "folder": "pakiety",
+      "plik": "rozklad-od-13-12-2026.json",
+      "rodzaj": "Status rozkładu jazdy od 13.12.2026 dla pociągów pilota",
+      "rozmiar_bajtow": 5894,
+      "sha256": "1c02ff609d7a35dfcaa8698560b10547a893f8f8dece7bf29b8b1aee575e1140",
+      "zawartosc": "Status porównania źródeł dla edycji od 13.12.2026: brak danych w obu źródłach (geo-blokada PLK dla środowiska Milo), żadne godziny nie zostały wpisane.",
+      "zrodlo": "Portal Pasażera PLK / PKP Intercity — próba pobrania 2026-12-08, źródła nieosiągalne z tego środowiska"
+    },
+    {
+      "data_pobrania": "2026-12-08",
+      "data_publikacji_do_magazynu": "2026-12-08",
+      "drive_file_id": "1AvYw73ED2TBUOL-hABjAyt6Nk9b07sr9",
+      "drive_link_pobierania": "https://drive.google.com/uc?export=download&id=1AvYw73ED2TBUOL-hABjAyt6Nk9b07sr9",
+      "edycja_danych": "kursy GTFS feed 2026-12-08; kotwice zal. 2.6 stan na 13.12.2026",
+      "folder": "pakiety",
+      "plik": "mapowanie-linii.json",
+      "rodzaj": "Mapowanie linii — przypisanie kursow GTFS do linii PLK i kilometrazu liniowego",
+      "rozmiar_bajtow": 2376526,
+      "sha256": "f564f58f1f3eba887563fda70ed77817c6d526d4b21d8363dd32ad0969dd2392",
+      "uwaga": "Wersja v6 (2026-12-08): naprawiono kolizje nazw kotwic zal. 2.6 (np. 'Muszyna (Gr)' nadpisywala stacje 'Muszyna' - km 146,374 zamiast 138,838), co odblokowalo m.in. klaster Muszyna/Krynica i Gorlice; kotwice to teraz multizbior (linia, nazwa) -> wszystkie km. Wyjatki bez mapowania: odcinki zagraniczne kursow miedzynarodowych, 21 luk wewnetrznych bez sciezki w grafie transferow (m.in. nocne pociagi Warszawa - Zakopane z odcinkami bez przystankow posrednich dl. 100-400 km) oraz kursy calkowicie poza siecia PLK. W korytarzach rownoleglych o identycznym kilometrazu (m.in. 1/447, 202/250) wybrana linia moze byc dowolna z pary; kilometraz jest rownowazny.",
+      "zawartosc": "3573 wzorce tras dla 17 318 kursow: 16 552 kursy z pelnym mapowaniem, 569 czesciowych, 197 bez; 64 453 z 66 020 odcinkow miedzy przystankami ma numer linii i kilometraz liniowy przystankow z flaga jakosci (2 = kotwica zal. 2.6 / dokladny, 1 = przyblizony: interpolacja lub kotwica syntetyczna). Luki wewnetrzne wypelnione sciezka linii przez graf transferow (m.in. Sucha Beskidzka Zamek - Kalwaria Zebrzydowska Lanckorona: linie 98/97). Dzieki temu aplikacja pokazuje predkosci drogowe zal. 2.1 i kilometraz liniowy dla kazdego pociagu, nie tylko pilota.",
+      "zrodlo": "Regulamin sieci PLK 2026/2027: zalacznik 2.6 (Km osi posterunkow, wydruk 19.11.2026) i zalacznik 1 (koncowki linii); kursy: GTFS „Polish Trains” (mkuran.pl), feed 2026-12-08"
+    },
+    {
+      "data_pobrania": "2026-12-08",
+      "data_publikacji_do_magazynu": "2026-12-08",
+      "drive_file_id": "1XdvolTRWwF9PVlvuyFBTIM-d_o860JsG",
+      "drive_link_pobierania": "https://drive.google.com/uc?export=download&id=1XdvolTRWwF9PVlvuyFBTIM-d_o860JsG",
+      "edycja_danych": "ważna 30.08.2026 – 12.12.2026; najnowsze poprawki: Warszawa 12, Lublin 9, Kraków 14, Sosnowiec 19, Gdańsk 12, Wrocław 25, Poznań 10, Szczecin 4",
+      "folder": "pakiety",
+      "plik": "wos-cala-siec.json",
+      "rodzaj": "WOS (Dodatek 2) — zwolnienia stałe, cała sieć PLK, wszystkie zakłady",
+      "rozmiar_bajtow": 1037831,
+      "sha256": "d7567ef88b892875abe93dce70c6a32558e2f36391947a3730e49f45df97953f",
+      "zawartosc": "3046 wpisów z Dodatku 2 dla 320 linii, w tym 1540 zwolnień szlakowych z prędkością na 234 liniach i 1387 wpisów Vd (tory alternatywne stacji węzłowych); per wpis: linia, km od–do, tor, prędkość w kierunku nieparzystym i parzystym, przyczyna, odcinek, uwagi. Linie 1 i 4 zweryfikowane wobec pakietu pilota — zgodne.",
+      "zrodlo": "Dodatek 2 do WRJ (Wykaz Ostrzeżeń Stałych), portalwos.pl — pliki PDF wszystkich 8 zakładów (IDDE1–IDDE8), pobrane 2026-12-08"
+    }
+  ],
+  "rozklad": {
+    "edycja_od_13_12_2026": "BRAK DANYCH — edycja od 13.12.2026 czeka na plik z Portalu Pasażera (ZIP tablic sieciowych, tablica 100) wrzucony do folderu „wrzutka” albo na pobranie przez kolektor, gdy źródła PLK staną się osiągalne. Żadne godziny od 13.12.2026 nie zostały wpisane do aplikacji.",
+    "status_godzin_pilota": "Godziny pociągów pilota (EIP 4508, IC 41008 Silesia, IC 41012 Sobieski) zweryfikowane w Portalu Pasażera PLK — rozkład ważny do 12.12.2026."
+  },
+  "status_magazynu_drive": "AKTYWNY — Google Drive połączony 2026-12-08. Folder „Nawigacja kolejowa — dane aplikacji” utworzony, udostępniony tylko do odczytu przez link; pakiety i manifest wgrane 2026-12-08. Kolektor codziennie o 04:00 (Europe/Warsaw) sprawdza źródła i „wrzutkę”, podmienia przestarzałe pakiety i aktualizuje manifest.",
+  "wersja_manifestu": 6,
+  "lustro_github": {
+    "repozytorium": "k0mbinerki/nawigacja-kolejowa-dane01",
+    "url": "https://github.com/k0mbinerki/nawigacja-kolejowa-dane01",
+    "surowe_pliki_baza": "https://raw.githubusercontent.com/k0mbinerki/nawigacja-kolejowa-dane01/main/",
+    "manifest_url": "https://raw.githubusercontent.com/k0mbinerki/nawigacja-kolejowa-dane01/main/manifest.json",
+    "status": "Repozytorium k0mbinerki/nawigacja-kolejowa-dane01 istnieje i jest publiczne; aplikacja Muse ma do niego dostęp do odczytu, ale zapis zwraca 403 (Resource not accessible by integration) — instalacja aplikacji GitHub Muse ma na tym repozytorium uprawnienia tylko do odczytu. Publikacja lustra (manifest + pakiety z folderu lustro-github/ projektu) czeka na nadanie aplikacji Muse uprawnienia do zapisu (Contents: Read and write) w ustawieniach instalacji GitHub. Po odblokowaniu zapisu kolektor publikuje w oba miejsca (Drive + GitHub). raw.githubusercontent.com wysyła Access-Control-Allow-Origin: *, więc aplikacja w przeglądarce może czytać lustro (Drive tego nagłówka nie wysyła).",
+    "rola": "Aplikacja sprawdza magazyn przez lustro GitHub; Drive pozostaje magazynem głównym dla człowieka."
+  }
+}
