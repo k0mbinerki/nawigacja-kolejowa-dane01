@@ -1,0 +1,44 @@
+name: Pozycje na żywo
+
+# Co 10 minut buduje lekką migawkę pozycji pociągów (live/pozycje-na-zywo.json)
+# z feedu GTFS-Realtime mkuran.pl. Aplikacja Nawigacja kolejowa czyta migawkę
+# z raw.githubusercontent.com — bez blokady CORS i bez pobierania 36 MB feedu.
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pozycje-na-zywo
+  cancel-in-progress: false
+
+jobs:
+  migawka:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pobranie repozytorium
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Budowa migawki
+        run: python3 live/build_snapshot.py
+
+      - name: Commit tylko przy zmianie
+        run: |
+          if git diff --quiet -- live/pozycje-na-zywo.json; then
+            echo "Migawka bez zmian — brak commita."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add live/pozycje-na-zywo.json
+          git commit -m "Aktualizacja migawki pozycji na żywo"
+          git push
