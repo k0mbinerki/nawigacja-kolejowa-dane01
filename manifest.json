@@ -53,6 +53,30 @@
       "folder": "pakiety",
       "plik": "rozklady-gtfs-kompakt.json",
       "rodzaj": "Rozkłady jazdy — wszystkie pociągi pasażerskie (wersja kompaktowa do aplikacji)",
+      "reprezentacja_drive": {
+        "forma": "jeden plik",
+        "plik": "rozklady-gtfs-kompakt.json",
+        "rozmiar_bajtow": 8098097,
+        "sha256": "378d74e70d96e476c6f443260f0c488f2abf9d12a245d33dfee96c8250e61e29"
+      },
+      "reprezentacja_github": {
+        "forma": "plik w częściach bajtowych (limit rozmiaru pojedynczego zapisu do GitHuba)",
+        "czesci": [
+          {
+            "plik": "rozklady-gtfs-kompakt.json.001",
+            "rozmiar_bajtow": 4049048,
+            "sha256": "08d067aa4024465bc6d6bdeb0706a5a648a635ac7a4f2004e34f6a3883712bd2"
+          },
+          {
+            "plik": "rozklady-gtfs-kompakt.json.002",
+            "rozmiar_bajtow": 4049049,
+            "sha256": "094e9921e7b2bc65ac1840b7d6344abe0d3acddb91681fa2aa81b1ac5a784baf"
+          }
+        ],
+        "rozmiar_bajtow_calosci": 8098097,
+        "sha256_calosci": "378d74e70d96e476c6f443260f0c488f2abf9d12a245d33dfee96c8250e61e29",
+        "uwaga": "Aplikacja pobiera części po kolei, łączy je w jeden plik i przed użyciem weryfikuje SHA-256 całości wobec pola sha256_calosci; przy niezgodności zostaje przy wersji wbudowanej."
+      },
       "rozmiar_bajtow": 8098097,
       "sha256": "378d74e70d96e476c6f443260f0c488f2abf9d12a245d33dfee96c8250e61e29",
       "uwaga": "2026-12-08: pakiet przebudowany z normalizacją przejścia przez północ (+1440 min w obrębie kursu, aż czasy przystanków są niemalejące). Naprawia kurs PR 5187 (Berlin-Lichtenberg → Kostrzyn), którego czasy po północy feed GTFS zapisał bez +1440 (Herrensee było 1,0/1,5 zamiast 1441/1441,5). Po przebudowie wszystkie 17 318 kursów ma niemalejące czasy; liczby pociągów, kursów i stacji bez zmian.",
@@ -108,13 +132,13 @@
     "status_godzin_pilota": "Godziny pociągów pilota (EIP 4508, IC 41008 Silesia, IC 41012 Sobieski) zweryfikowane w Portalu Pasażera PLK — rozkład ważny do 12.12.2026."
   },
   "status_magazynu_drive": "AKTYWNY — Google Drive połączony 2026-12-08. Folder „Nawigacja kolejowa — dane aplikacji” utworzony, udostępniony tylko do odczytu przez link; pakiety i manifest wgrane 2026-12-08. Kolektor codziennie o 04:00 (Europe/Warsaw) sprawdza źródła i „wrzutkę”, podmienia przestarzałe pakiety i aktualizuje manifest.",
-  "wersja_manifestu": 6,
+  "wersja_manifestu": 7,
   "lustro_github": {
     "repozytorium": "k0mbinerki/nawigacja-kolejowa-dane01",
     "url": "https://github.com/k0mbinerki/nawigacja-kolejowa-dane01",
     "surowe_pliki_baza": "https://raw.githubusercontent.com/k0mbinerki/nawigacja-kolejowa-dane01/main/",
     "manifest_url": "https://raw.githubusercontent.com/k0mbinerki/nawigacja-kolejowa-dane01/main/manifest.json",
-    "status": "Repozytorium k0mbinerki/nawigacja-kolejowa-dane01 istnieje i jest publiczne; aplikacja Muse ma do niego dostęp do odczytu, ale zapis zwraca 403 (Resource not accessible by integration) — instalacja aplikacji GitHub Muse ma na tym repozytorium uprawnienia tylko do odczytu. Publikacja lustra (manifest + pakiety z folderu lustro-github/ projektu) czeka na nadanie aplikacji Muse uprawnienia do zapisu (Contents: Read and write) w ustawieniach instalacji GitHub. Po odblokowaniu zapisu kolektor publikuje w oba miejsca (Drive + GitHub). raw.githubusercontent.com wysyła Access-Control-Allow-Origin: *, więc aplikacja w przeglądarce może czytać lustro (Drive tego nagłówka nie wysyła).",
+    "status": "AKTYWNE — aplikacja Muse zainstalowana na repozytorium k0mbinerki/nawigacja-kolejowa-dane01 z prawem zapisu; lustro opublikowane 2026-12-08 (manifest i pakiety na gałęzi main). Manifest pobiera się z raw.githubusercontent.com ze statusem 200 i nagłówkiem Access-Control-Allow-Origin: *, więc aplikacja w przeglądarce czyta magazyn przez lustro. Pakiet rozklady-gtfs-kompakt.json (8 098 097 B) przekracza limit pojedynczego zapisu przez konektor GitHub, dlatego na GitHubie jest opublikowany w dwóch częściach bajtowych (.001 i .002) — szczegóły w polu reprezentacja_github tego pakietu; na Drive ten sam pakiet pozostaje jednym plikiem (reprezentacja_drive). Kolektor publikuje w oba miejsca (Drive + GitHub).",
     "rola": "Aplikacja sprawdza magazyn przez lustro GitHub; Drive pozostaje magazynem głównym dla człowieka."
   }
 }
