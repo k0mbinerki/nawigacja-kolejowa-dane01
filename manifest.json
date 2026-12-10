@@ -1,5 +1,5 @@
 {
- "data_przygotowania": "2026-12-09",
+ "data_przygotowania": "2026-12-10",
  "drive": {
   "folder_glowny_id": "1R1JdJtQdPkBT3Ins2OXO0KFT_kzSD0HB",
   "folder_pakiety_id": "1ak0eoYAJF39abrxF5ftRJg_rGKdrlo8_",
@@ -25,17 +25,17 @@
  "pakiety": [
   {
    "data_pobrania": "2026-12-07",
-   "data_publikacji_do_magazynu": "2026-12-08",
+   "data_publikacji_do_magazynu": "2026-12-10",
    "drive_file_id": "1OQiWb_7knLVc7GBkNfVeaI73OsX3QmtN",
    "drive_link_pobierania": "https://drive.google.com/uc?export=download&id=1OQiWb_7knLVc7GBkNfVeaI73OsX3QmtN",
    "edycja_danych": "stan na 13.12.2026",
    "folder": "pakiety",
    "plik": "predkosci-drogowe-cala-siec.json",
    "rodzaj": "Prędkości drogowe — cała sieć PLK",
-   "rozmiar_bajtow": 879914,
-   "sha256": "6da749237ee115636aa0c22c628504e76c5eeaf9c4f96d29bcdcef28f567fe69",
-   "zawartosc": "780 linii, 6485 odcinków; per odcinek: linia, km od–do, tor 1 / tor 2, Vmax osobno dla EZT i składów wagonowych.",
-   "zrodlo": "Regulamin sieci 2026/2027, załącznik 2.1 „Wykaz maksymalnych prędkości” (PLK), zmiana 27, data wydruku 19.11.2026"
+   "rozmiar_bajtow": 1328422,
+   "sha256": "e2105ab31bb559e99a266e4ff1e6340ff13a4b5dac156b11c3a5188f92d1dfa8",
+   "zawartosc": "780 linii, 6490 odcinków; per odcinek: linia, km od–do, tor 1 / tor 2, Vmax osobno dla EZT i składów wagonowych.",
+   "zrodlo": "Regulamin sieci 2026/2027, załącznik 2.1 „Wykaz maksymalnych prędkości” (PLK), zmiana 27, data wydruku 08.12.2026"
   },
   {
    "data_pobrania": "2026-12-07",
@@ -126,18 +126,18 @@
    "zrodlo": "Regulamin sieci PLK 2026/2027: zalacznik 2.6 (Km osi posterunkow, wydruk 19.11.2026) i zalacznik 1 (koncowki linii); kursy: GTFS „Polish Trains” (mkuran.pl), feed 2026-12-08"
   },
   {
-   "data_pobrania": "2026-12-08",
-   "data_publikacji_do_magazynu": "2026-12-08",
+   "data_pobrania": "2026-12-10",
+   "data_publikacji_do_magazynu": "2026-12-10",
    "drive_file_id": "1XdvolTRWwF9PVlvuyFBTIM-d_o860JsG",
    "drive_link_pobierania": "https://drive.google.com/uc?export=download&id=1XdvolTRWwF9PVlvuyFBTIM-d_o860JsG",
-   "edycja_danych": "ważna 30.08.2026 – 12.12.2026; najnowsze poprawki: Warszawa 12, Lublin 9, Kraków 14, Sosnowiec 19, Gdańsk 12, Wrocław 25, Poznań 10, Szczecin 4",
+   "edycja_danych": "ważna 30.08.2026 – 12.12.2026; najnowsze poprawki: Warszawa 12, Lublin 9, Kraków 14, Sosnowiec 19, Gdańsk 12, Wrocław 26, Poznań 11, Szczecin 4",
    "folder": "pakiety",
    "plik": "wos-cala-siec.json",
    "rodzaj": "WOS (Dodatek 2) — zwolnienia stałe, cała sieć PLK, wszystkie zakłady",
-   "rozmiar_bajtow": 1037831,
-   "sha256": "d7567ef88b892875abe93dce70c6a32558e2f36391947a3730e49f45df97953f",
+   "rozmiar_bajtow": 1037883,
+   "sha256": "e78311c66d5326b5f8da962c1c1bdd81b5d82e32744d60d0cc7d9708ab4f5912",
    "zawartosc": "3046 wpisów z Dodatku 2 dla 320 linii, w tym 1540 zwolnień szlakowych z prędkością na 234 liniach i 1387 wpisów Vd (tory alternatywne stacji węzłowych); per wpis: linia, km od–do, tor, prędkość w kierunku nieparzystym i parzystym, przyczyna, odcinek, uwagi. Linie 1 i 4 zweryfikowane wobec pakietu pilota — zgodne.",
-   "zrodlo": "Dodatek 2 do WRJ (Wykaz Ostrzeżeń Stałych), portalwos.pl — pliki PDF wszystkich 8 zakładów (IDDE1–IDDE8), pobrane 2026-12-08"
+   "zrodlo": "Dodatek 2 do WRJ (Wykaz Ostrzeżeń Stałych), portalwos.pl — pliki PDF wszystkich 8 zakładów (IDDE1–IDDE8), pobrane 2026-12-10"
   },
   {
    "data_pobrania": "2026-12-09",
