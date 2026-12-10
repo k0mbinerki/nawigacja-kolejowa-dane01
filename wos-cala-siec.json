@@ -1,7 +1,7 @@
 {
  "dokument": "Wykaz Ostrzeżeń Stałych (Dodatek 2) — cała sieć PLK, wszystkie zakłady linii kolejowych",
  "edycja": "ważna 30.08.2026 – 12.12.2026",
- "data_pobrania": "2026-12-08",
+ "data_pobrania": "2026-12-10",
  "zrodla": [
   {
    "kod": "IDDE1",
@@ -41,15 +41,15 @@
   {
    "kod": "IDDE6",
    "iz": "IZ Wrocław",
-   "poprawka": "popr. 25",
-   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE6-Dodatek-2-IZ-Wroclaw-z-popr-25-od-4-XII-26.pdf",
+   "poprawka": "popr. 26",
+   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE6-Dodatek-2-IZ-Wroclaw-z-popr-26-od-8-XII-26.pdf",
    "wpisow": 391
   },
   {
    "kod": "IDDE7",
    "iz": "IZ Poznań",
-   "poprawka": "popr. 10",
-   "url": "https://portalwos.pl/wp-content/uploads/2026/10/IDDE7-Dodatek-2-IZ-Poznan-z-popr-10-od-30-X-26.pdf",
+   "poprawka": "popr. 11",
+   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE7-Dodatek-2-IZ-Poznan-z-popr-11-od-9-XII-26.pdf",
    "wpisow": 462
   },
   {
@@ -32187,7 +32187,7 @@
    "przyczyna": "4 pogorszenie stanu toru",
    "odcinek": "1 Bierutów",
    "uwagi": "8",
-   "nr_zmiany": null,
+   "nr_zmiany": "26",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -37962,7 +37962,7 @@
    "przyczyna": "zaniżone parametry toru",
    "odcinek": "Żary",
    "uwagi": "Linia 282",
-   "nr_zmiany": null,
+   "nr_zmiany": "11",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -39852,7 +39852,7 @@
    "przyczyna": "zaniżone parametry toru JELENIA",
    "odcinek": "Żary",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "11",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -41502,7 +41502,7 @@
    "przyczyna": "zaniżone parametry podkładów",
    "odcinek": "Sulechów",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "11",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -42537,7 +42537,7 @@
    "przyczyna": "zaniżone parametry toru WOLSZTYN IZ Zielona Góra MIĘDZYCHÓD",
    "odcinek": "Żary",
    "uwagi": "Linia 282",
-   "nr_zmiany": null,
+   "nr_zmiany": "11",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -42642,7 +42642,7 @@
    "przyczyna": "IZ Zielona Góra zaniżone parametry podkładów 32",
    "odcinek": "Sulechów",
    "uwagi": "Linia 358",
-   "nr_zmiany": null,
+   "nr_zmiany": "11",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -45761,5 +45761,5 @@
   "linii_z_wpisami": 320,
   "linii_ze_zwolnieniami_szlakowymi": 234
  },
- "regresja_pilot": "Linie 1 i 4 zweryfikowane wobec pliku pilota (popr. 3/2/7): wszystkie 11 zwolnień korytarza Katowice—Warszawa zgodne co do km, toru i prędkości w parsie z najnowszych poprawek (Warszawa 12 / Lublin 9 / Sosnowiec 19); na linii 4 brak zwolnień na torach głównych — wyłącznie wpisy Vd i bez prędkości, zgodnie z pilotem."
+ "regresja_pilot": "Linie 1 i 4 zweryfikowane wobec pliku pilota (popr. 3/2/7): wszystkie 11 zwolnień korytarza Katowice—Warszawa zgodne co do km, toru i prędkości w parsie z najnowszych poprawek (Warszawa 12 / Lublin 9 / Sosnowiec 19 / Wrocław 26 / Poznań 11); na linii 4 brak zwolnień na torach głównych — wyłącznie wpisy Vd i bez prędkości, zgodnie z pilotem. Weryfikacja 2026-12-10."
 }
