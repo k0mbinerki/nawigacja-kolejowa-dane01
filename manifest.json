@@ -111,17 +111,17 @@
    "zrodlo": "Portal Pasażera PLK / PKP Intercity — próba pobrania 2026-12-08, źródła nieosiągalne z tego środowiska"
   },
   {
-   "data_pobrania": "2026-12-08",
-   "data_publikacji_do_magazynu": "2026-12-08",
+   "data_pobrania": "2026-12-10",
+   "data_publikacji_do_magazynu": "2026-12-10",
    "drive_file_id": "1AvYw73ED2TBUOL-hABjAyt6Nk9b07sr9",
    "drive_link_pobierania": "https://drive.google.com/uc?export=download&id=1AvYw73ED2TBUOL-hABjAyt6Nk9b07sr9",
    "edycja_danych": "kursy GTFS feed 2026-12-08; kotwice zal. 2.6 stan na 13.12.2026",
    "folder": "pakiety",
    "plik": "mapowanie-linii.json",
    "rodzaj": "Mapowanie linii — przypisanie kursow GTFS do linii PLK i kilometrazu liniowego",
-   "rozmiar_bajtow": 2376526,
-   "sha256": "f564f58f1f3eba887563fda70ed77817c6d526d4b21d8363dd32ad0969dd2392",
-   "uwaga": "Wersja v6 (2026-12-08): naprawiono kolizje nazw kotwic zal. 2.6 (np. 'Muszyna (Gr)' nadpisywala stacje 'Muszyna' - km 146,374 zamiast 138,838), co odblokowalo m.in. klaster Muszyna/Krynica i Gorlice; kotwice to teraz multizbior (linia, nazwa) -> wszystkie km. Wyjatki bez mapowania: odcinki zagraniczne kursow miedzynarodowych, 21 luk wewnetrznych bez sciezki w grafie transferow (m.in. nocne pociagi Warszawa - Zakopane z odcinkami bez przystankow posrednich dl. 100-400 km) oraz kursy calkowicie poza siecia PLK. W korytarzach rownoleglych o identycznym kilometrazu (m.in. 1/447, 202/250) wybrana linia moze byc dowolna z pary; kilometraz jest rownowazny.",
+   "rozmiar_bajtow": 2377869,
+   "sha256": "a76deac0cf9dad6a65af79ca31a0b5fe8339c75ebe658d59619ce3cf0901731c",
+   "uwaga": "Wersja v6 (2026-12-08): naprawiono kolizje nazw kotwic zal. 2.6 (np. 'Muszyna (Gr)' nadpisywala stacje 'Muszyna' - km 146,374 zamiast 138,838), co odblokowalo m.in. klaster Muszyna/Krynica i Gorlice; kotwice to teraz multizbior (linia, nazwa) -> wszystkie km. Wyjatki bez mapowania: odcinki zagraniczne kursow miedzynarodowych, 21 luk wewnetrznych bez sciezki w grafie transferow (m.in. nocne pociagi Warszawa - Zakopane z odcinkami bez przystankow posrednich dl. 100-400 km) oraz kursy calkowicie poza siecia PLK. W korytarzach rownoleglych o identycznym kilometrazu (m.in. 1/447, 202/250) wybrana linia moze byc dowolna z pary; kilometraz jest rownowazny. Korekta 2026-12-10 (audyt wobec kształtów GTFS): odcinek Żory — Czechowice-Dziedzice w 6 wzorcach (m.in. IC 73150/1 i 37150/1) przeroutowany z linii 148/139 na 159+157+93 (przez Pawłowice Śląskie i Chybie) oraz Poznań Główny — Swarzędz w 16 wzorcach z linii 3 na 272+352 (przez Poznań Starołękę) — kształty kursów i kotwice zał. 2.6 potwierdziły, że poprzednie przypisanie linii było sprzeczne z fizyczną trasą.",
    "zawartosc": "3573 wzorce tras dla 17 318 kursow: 16 552 kursy z pelnym mapowaniem, 569 czesciowych, 197 bez; 64 453 z 66 020 odcinkow miedzy przystankami ma numer linii i kilometraz liniowy przystankow z flaga jakosci (2 = kotwica zal. 2.6 / dokladny, 1 = przyblizony: interpolacja lub kotwica syntetyczna). Luki wewnetrzne wypelnione sciezka linii przez graf transferow (m.in. Sucha Beskidzka Zamek - Kalwaria Zebrzydowska Lanckorona: linie 98/97). Dzieki temu aplikacja pokazuje predkosci drogowe zal. 2.1 i kilometraz liniowy dla kazdego pociagu, nie tylko pilota.",
    "zrodlo": "Regulamin sieci PLK 2026/2027: zalacznik 2.6 (Km osi posterunkow, wydruk 19.11.2026) i zalacznik 1 (koncowki linii); kursy: GTFS „Polish Trains” (mkuran.pl), feed 2026-12-08"
   },
@@ -184,5 +184,5 @@
   "status_godzin_pilota": "Godziny pociągów pilota (EIP 4508, IC 41008 Silesia, IC 41012 Sobieski) zweryfikowane w Portalu Pasażera PLK — rozkład ważny do 12.12.2026."
  },
  "status_magazynu_drive": "AKTYWNY — Google Drive połączony 2026-12-08. Folder „Nawigacja kolejowa — dane aplikacji” utworzony, udostępniony tylko do odczytu przez link; pakiety i manifest wgrane 2026-12-08. Kolektor codziennie o 04:00 (Europe/Warsaw) sprawdza źródła i „wrzutkę”, podmienia przestarzałe pakiety i aktualizuje manifest.",
- "wersja_manifestu": 9
+ "wersja_manifestu": 10
 }
