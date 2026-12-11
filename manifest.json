@@ -1,5 +1,5 @@
 {
- "data_przygotowania": "2026-12-10",
+ "data_przygotowania": "2026-12-11",
  "drive": {
   "folder_glowny_id": "1R1JdJtQdPkBT3Ins2OXO0KFT_kzSD0HB",
   "folder_pakiety_id": "1ak0eoYAJF39abrxF5ftRJg_rGKdrlo8_",
@@ -177,6 +177,19 @@
    "uwaga": "Kursy dopasowane do tripów feeda po sygnaturze liczonej tą samą kanoniczną konstrukcją kursów co indeks — 19 382/19 382 (100%). Kursy bez kształtu w feedzie (1 166) aplikacja rysuje odcinkami prostymi między przystankami.",
    "zawartosc": "3 505 polilinii kształtu (352602 punktów po uproszczeniu Douglasa-Peuckera, tolerancja 60 m); geometrię ma 18 216 z 19 382 kursów (94,0%); przypisanie per numer pociągu i kolejność kursów jak w pakiecie rozklady-gtfs-kompakt.json.",
    "zrodlo": "GTFS „Polish Trains” (mkuran.pl) — shapes.txt i trips.txt tego samego feeda, z którego zbudowano indeks rozkładów"
+  },
+  {
+   "data_pobrania": "2026-12-11",
+   "data_publikacji_do_magazynu": "2026-12-11",
+   "edycja_danych": "ekstrakt Geofabrik poland-261210 (stan na 10.12.2026)",
+   "folder": "pakiety",
+   "plik": "geometria-linii-osm.json",
+   "rodzaj": "Geometria torów OSM — warstwa zapasowa dopasowania GPS (tylko geometria, bez prędkości)",
+   "rozmiar_bajtow": 2000605,
+   "sha256": "85b4de45cb196c9f872fcb7c4442e9f3e6fef95eb6738606b30dc91e1b03f143",
+   "zawartosc": "695 linii kolejowych PKP, geometria torów z OpenStreetMap (pojedyncze tory, uproszczenie ~7 m)",
+   "zrodlo": "OpenStreetMap, ekstrakt Geofabrik poland-latest (poland-261210.osm.pbf), licencja ODbL, © OpenStreetMap contributors",
+   "licencja": "ODbL — pakiet publikowany otwarcie, z atrybucją © OpenStreetMap contributors"
   }
  ],
  "rozklad": {
@@ -184,5 +197,5 @@
   "status_godzin_pilota": "Godziny pociągów pilota (EIP 4508, IC 41008 Silesia, IC 41012 Sobieski) zweryfikowane w Portalu Pasażera PLK — rozkład ważny do 12.12.2026."
  },
  "status_magazynu_drive": "AKTYWNY — Google Drive połączony 2026-12-08. Folder „Nawigacja kolejowa — dane aplikacji” utworzony, udostępniony tylko do odczytu przez link; pakiety i manifest wgrane 2026-12-08. Kolektor codziennie o 04:00 (Europe/Warsaw) sprawdza źródła i „wrzutkę”, podmienia przestarzałe pakiety i aktualizuje manifest.",
- "wersja_manifestu": 13
+ "wersja_manifestu": 14
 }
