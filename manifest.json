@@ -185,9 +185,9 @@
    "folder": "pakiety",
    "plik": "geometria-linii-osm.json",
    "rodzaj": "Geometria torów OSM — warstwa zapasowa dopasowania GPS (tylko geometria, bez prędkości)",
-   "rozmiar_bajtow": 2000605,
-   "sha256": "85b4de45cb196c9f872fcb7c4442e9f3e6fef95eb6738606b30dc91e1b03f143",
-   "zawartosc": "695 linii kolejowych PKP, geometria torów z OpenStreetMap (pojedyncze tory, uproszczenie ~7 m)",
+   "rozmiar_bajtow": 2022452,
+   "sha256": "7b31df812cbb271f042603375d02870d4a852ccc599fb7338a8ffdc7b0b05c2e",
+   "zawartosc": "695 linii kolejowych PKP, 99 143 punkty; geometria torów z OpenStreetMap (pojedyncze tory, uproszczenie ~7 m); audyt sieci 2026-12-11: dopisano 293 polilinie / 239,5 km łańcuchowaniem między kotwicami zał. 2.6 dla linii z lukami tagowania ref w OSM (pokrycie kotwic linii docelowych 85,4% → 96,4%)",
    "zrodlo": "OpenStreetMap, ekstrakt Geofabrik poland-latest (poland-261210.osm.pbf), licencja ODbL, © OpenStreetMap contributors",
    "licencja": "ODbL — pakiet publikowany otwarcie, z atrybucją © OpenStreetMap contributors"
   }
@@ -197,5 +197,5 @@
   "status_godzin_pilota": "Godziny pociągów pilota (EIP 4508, IC 41008 Silesia, IC 41012 Sobieski) zweryfikowane w Portalu Pasażera PLK — rozkład ważny do 12.12.2026."
  },
  "status_magazynu_drive": "AKTYWNY — Google Drive połączony 2026-12-08. Folder „Nawigacja kolejowa — dane aplikacji” utworzony, udostępniony tylko do odczytu przez link; pakiety i manifest wgrane 2026-12-08. Kolektor codziennie o 04:00 (Europe/Warsaw) sprawdza źródła i „wrzutkę”, podmienia przestarzałe pakiety i aktualizuje manifest.",
- "wersja_manifestu": 14
+ "wersja_manifestu": 15
 }
