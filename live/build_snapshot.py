@@ -29,6 +29,7 @@ import json
 import math
 import os
 import sys
+import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -79,6 +80,31 @@ def parse_iso(s):
     return datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
+def fetch_feed():
+    """Pobranie feedu z ponowieniami (poprawka 2026-12-16).
+
+    Serwer potrafi urwać transmisję w połowie odpowiedzi
+    (http.client.IncompleteRead przy ~4 MB JSON-a) — pojedyncza próba
+    bez ponowienia kończyła wtedy cały przebieg błędem i mailem
+    z GitHuba. Ponawiamy do 4 razy z rosnącą przerwą; dopiero kompletny,
+    poprawnie sparsowany JSON kończy pobieranie. Po 4 niepowodzeniach
+    wyjątek przerywa przebieg jak dotąd (prawdziwa awaria źródła ma
+    być widoczna, nie ukrywana)."""
+    last_exc = None
+    for attempt, delay in enumerate((0, 5, 15, 30)):
+        if delay:
+            time.sleep(delay)
+        try:
+            req = urllib.request.Request(FEED_URL, headers={"User-Agent": "nawigacja-kolejowa-migawka/1.0"})
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                raw = resp.read()
+            return json.loads(raw.decode("utf-8"))
+        except Exception as exc:  # IncompleteRead, URLError, błąd JSON, ...
+            last_exc = exc
+            print(f"próba {attempt + 1}/4 pobrania feedu nieudana: {exc!r}")
+    raise last_exc
+
+
 def main():
     tz = warsaw_tz()
     now = datetime.now(tz)
@@ -91,9 +117,7 @@ def main():
     win_lo = now - timedelta(hours=2)
     win_hi = now + timedelta(hours=24)
 
-    req = urllib.request.Request(FEED_URL, headers={"User-Agent": "nawigacja-kolejowa-migawka/1.0"})
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        feed = json.load(resp)
+    feed = fetch_feed()
 
     feed_dt = parse_iso(feed.get("timestamp"))
 
