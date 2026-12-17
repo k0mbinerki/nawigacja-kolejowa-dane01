@@ -175,14 +175,14 @@
   },
   {
    "data_pobrania": "2026-12-11",
-   "data_publikacji_do_magazynu": "2026-12-13",
+   "data_publikacji_do_magazynu": "2026-12-17",
    "edycja_danych": "ekstrakt Geofabrik poland-261210 (stan na 10.12.2026)",
    "folder": "pakiety",
    "plik": "geometria-linii-osm.json",
    "rodzaj": "Geometria torów OSM — warstwa zapasowa dopasowania GPS (tylko geometria, bez prędkości)",
-   "rozmiar_bajtow": 4749449,
-   "sha256": "97049cc46b4269c4ca97c2b5dd5fc6829fe2d34efe6ad20f21f23e90d9cacc31",
-   "zawartosc": "695 linii kolejowych PKP, 99143 punktów; geometria torów z OpenStreetMap (pojedyncze tory, uproszczenie ~7 m); audyt sieci 2026-12-11: dopisano 293 polilinie / 239,5 km łańcuchowaniem między kotwicami zał. 2.6 dla linii z lukami tagowania ref w OSM (pokrycie kotwic linii docelowych 85,4% → 96,4%). WARSTWA TORÓW RÓWNOLEGŁYCH (2026-12-13, sekcja „rownolegle”): 32419 torów / 74133 punktów — tory stacyjne OSM (service=siding/yard/crossover/spur) z obszarów stacji w korytarzach tras kursów oraz fragmenty łącznic ref>=600 przez obszary stacji; wyłącznie geometria OSM, bez danych PLK.",
+   "rozmiar_bajtow": 5541107,
+   "sha256": "8586927d7ba00dc2d38f6f2afd2c100cd3211bf7875f9a51bd3064843d7376a4",
+   "zawartosc": "695 linii kolejowych PKP, 99143 punktów; geometria torów z OpenStreetMap (pojedyncze tory, uproszczenie ~7 m); audyt sieci 2026-12-11: dopisano 293 polilinie / 239,5 km łańcuchowaniem między kotwicami zał. 2.6 dla linii z lukami tagowania ref w OSM (pokrycie kotwic linii docelowych 85,4% → 96,4%). WARSTWA TORÓW RÓWNOLEGŁYCH (2026-12-17, sekcja „rownolegle”): 37797 torów / 87446 punktów — tory stacyjne OSM (service=siding/yard/crossover/spur) z obszarów stacji CAŁEJ SIECI (bez ograniczenia do korytarzy kursów) oraz fragmenty łącznic ref>=600 przez obszary stacji; wyłącznie geometria OSM, bez danych PLK. Pole v toru: maxspeed z tagu drogi OSM w km/h (dane NIEOFICJALNE — oficjalne prędkości to zał. 2.1 PLK i WOS); v ma 8672 torów (22,9%).",
    "zrodlo": "OpenStreetMap, ekstrakt Geofabrik poland-latest (poland-261210.osm.pbf), licencja ODbL, © OpenStreetMap contributors",
    "licencja": "ODbL — pakiet publikowany otwarcie, z atrybucją © OpenStreetMap contributors",
    "reprezentacja_github": {
@@ -190,25 +190,25 @@
      {
       "plik": "geometria-linii-osm.json.001",
       "rozmiar_bajtow": 4000000,
-      "sha256": "2ea8a9ec2abea6a426d5e9b2bb6dd07e9f4eeeb20df011ee8236881f95e4b3ae"
+      "sha256": "9c13569dceca650881fc20cc744bbf66eb2f8bdfcc9db89ed87665b4492c70dd"
      },
      {
       "plik": "geometria-linii-osm.json.002",
-      "rozmiar_bajtow": 749449,
-      "sha256": "320e2f8b76dbaa009327984e8c234a1a69090e4c8c92eeae769da886cb75bcd0"
+      "rozmiar_bajtow": 1541107,
+      "sha256": "798c9bece902bf0510060d17e33153dd05a21d1e93c4dfae688350fb3cd322f4"
      }
     ],
     "forma": "plik w częściach bajtowych (limit rozmiaru pojedynczego zapisu do GitHuba)",
-    "rozmiar_bajtow_calosci": 4749449,
-    "sha256_calosci": "97049cc46b4269c4ca97c2b5dd5fc6829fe2d34efe6ad20f21f23e90d9cacc31"
+    "rozmiar_bajtow_calosci": 5541107,
+    "sha256_calosci": "8586927d7ba00dc2d38f6f2afd2c100cd3211bf7875f9a51bd3064843d7376a4"
    },
    "reprezentacja_drive": {
     "forma": "jeden plik",
     "plik": "geometria-linii-osm.json",
-    "rozmiar_bajtow": 4749449,
-    "sha256": "97049cc46b4269c4ca97c2b5dd5fc6829fe2d34efe6ad20f21f23e90d9cacc31"
+    "rozmiar_bajtow": 5541107,
+    "sha256": "8586927d7ba00dc2d38f6f2afd2c100cd3211bf7875f9a51bd3064843d7376a4"
    },
-   "uwaga": "Publikacja 2026-12-13: pakiet z warstwą torów równoległych wgrany na Drive; części lustra GitHub przygotowane lokalnie w lustro-github — push na GitHub wymaga kart Michala i jest organizowany osobno."
+   "uwaga": "Publikacja v22 (2026-12-17): w pakiecie podmieniona WYŁĄCZNIE sekcja „rownolegle” — warstwa korytarzowa (32419 torów) zastąpiona warstwą sieciową (37797 torów, cała sieć, pole v z maxspeed OSM); reszta pakietu bajt w bajt bez zmian (regresja: wachlarz Czechowic 107–116 identyczny, tor 116 l=693, v=60). Pakiet i manifest przygotowane lokalnie w hidden_files/publikacja-warstwa-siec — upload na Drive i push lustra GitHub wymagają kart Michala i są organizowane osobno."
   },
   {
    "data_pobrania": "2026-12-15",
@@ -229,5 +229,5 @@
   "status_godzin_pilota": "Godziny pociągów pilota (EIP 4508, IC 41008 Silesia, IC 41012 Sobieski) zweryfikowane w Portalu Pasażera PLK — rozkład ważny do 12.12.2026."
  },
  "status_magazynu_drive": "AKTYWNY — Google Drive połączony 2026-12-08. Folder „Nawigacja kolejowa — dane aplikacji” utworzony, udostępniony tylko do odczytu przez link; pakiety i manifest wgrane 2026-12-08. Kolektor codziennie o 04:00 (Europe/Warsaw) sprawdza źródła i „wrzutkę”, podmienia przestarzałe pakiety i aktualizuje manifest.",
- "wersja_manifestu": 21
+ "wersja_manifestu": 22
 }
