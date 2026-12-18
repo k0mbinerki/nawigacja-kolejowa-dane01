@@ -200,13 +200,13 @@
   {
    "data_pobrania": "2026-12-11",
    "data_publikacji_do_magazynu": "2026-12-18",
-   "edycja_danych": "OpenStreetMap, ekstrakt Geofabrik Polska; warstwa torów przebudowana 2026-12-18 (obszary wszystkich zlokalizowanych posterunków zał. 2.6)",
+   "edycja_danych": "OpenStreetMap, ekstrakt Geofabrik Polska; warstwa torów przebudowana 2026-12-18 na kompletne drogi OSM (bez cięcia i filtrowania fragmentów)",
    "folder": "pakiety",
    "plik": "geometria-linii-osm.json",
    "rodzaj": "Geometria torów OSM — warstwa zapasowa dopasowania GPS (tylko geometria, bez prędkości)",
-   "rozmiar_bajtow": 5710642,
-   "sha256": "87b2fa4061e2258ecc914e72e0c5b0eb8943e1d3a130e00c1158c2edfff2f0d0",
-   "zawartosc": "695 linii kolejowych PKP, 99143 punktów; geometria torów z OpenStreetMap (pojedyncze tory, nie pary torów); warstwa torów równoległych i stacyjnych CAŁEJ SIECI: 39550 torów (25527 z numerem toru, 9304 z prędkością OSM, 1385 z przypisaną linią)",
+   "rozmiar_bajtow": 9365347,
+   "sha256": "1efd664d11afe4db13c3a66dea9c3264540d990131e3af2b04a4fed742bbdd68",
+   "zawartosc": "695 linii kolejowych PKP, 99143 punktów; geometria torów z OpenStreetMap; warstwa torów stacyjnych CAŁEJ SIECI jako KOMPLETNE drogi OSM: 66131 dróg (45103 z numerem toru, 29998 z prędkością OSM, 24917 z przypisaną linią)",
    "zrodlo": "OpenStreetMap, ekstrakt Geofabrik poland-latest (poland-261210.osm.pbf), licencja ODbL, © OpenStreetMap contributors",
    "licencja": "ODbL — pakiet publikowany otwarcie, z atrybucją © OpenStreetMap contributors",
    "reprezentacja_github": {
@@ -214,26 +214,31 @@
      {
       "plik": "geometria-linii-osm.json.001",
       "rozmiar_bajtow": 4000000,
-      "sha256": "395919067bc99c2765ce0f0bfd6fee441fe72750d5b86dc4f35b8f049d38dc9a"
+      "sha256": "f395a1c2844046df0f982709d1ec9bb876026e24e158c3f0eee0a396413f7ee1"
      },
      {
       "plik": "geometria-linii-osm.json.002",
-      "rozmiar_bajtow": 1710642,
-      "sha256": "b87af12accf013d010a71ea8972478828c8f6830d983f6157bb4d451a0490742"
+      "rozmiar_bajtow": 4000000,
+      "sha256": "34dc15c892f9aca8a086de71935d572c7c21adcfc0211458755d099dad9da6c5"
+     },
+     {
+      "plik": "geometria-linii-osm.json.003",
+      "rozmiar_bajtow": 1365347,
+      "sha256": "93144ca30de12be170cbcbc03cf93e1f3f097baccd6532f476d44ea361eefc96"
      }
     ],
     "forma": "plik w częściach bajtowych (limit rozmiaru pojedynczego zapisu do GitHuba)",
-    "rozmiar_bajtow_calosci": 5710642,
-    "sha256_calosci": "87b2fa4061e2258ecc914e72e0c5b0eb8943e1d3a130e00c1158c2edfff2f0d0",
+    "rozmiar_bajtow_calosci": 9365347,
+    "sha256_calosci": "1efd664d11afe4db13c3a66dea9c3264540d990131e3af2b04a4fed742bbdd68",
     "uwaga": "Aplikacja pobiera części po kolei, łączy je w jeden plik i przed użyciem weryfikuje SHA-256 całości wobec pola sha256_calosci; przy niezgodności zostaje przy wersji wbudowanej."
    },
    "reprezentacja_drive": {
     "forma": "jeden plik",
     "plik": "geometria-linii-osm.json",
-    "rozmiar_bajtow": 5710642,
-    "sha256": "87b2fa4061e2258ecc914e72e0c5b0eb8943e1d3a130e00c1158c2edfff2f0d0"
+    "rozmiar_bajtow": 9365347,
+    "sha256": "1efd664d11afe4db13c3a66dea9c3264540d990131e3af2b04a4fed742bbdd68"
    },
-   "uwaga": "Publikacja v22 (2026-12-17): w pakiecie podmieniona WYŁĄCZNIE sekcja „rownolegle” — warstwa korytarzowa (32419 torów) zastąpiona warstwą sieciową (37797 torów, cała sieć, pole v z maxspeed OSM); reszta pakietu bajt w bajt bez zmian (regresja: wachlarz Czechowic 107–116 identyczny, tor 116 l=693, v=60). Pakiet i manifest przygotowane lokalnie w hidden_files/publikacja-warstwa-siec — upload na Drive i push lustra GitHub wymagają kart Michala i są organizowane osobno. Przebudowa warstwy torów 2026-12-18 (v2): środki obszarów rozszerzone o wszystkie zlokalizowane posterunki rejestru zał. 2.6 (+299 obszarów, w tym posterunki bez postojów w GTFS); torów 37 797 -> 39 550, regresja zerowa (żadna geometria v22 nie zniknęła). Zamknięta dziura Góra Włodowska (linia 4): 0 -> 12 torów w 1 km, 9 z numerem. Pokrycie zlokalizowanych posterunków rejestru 61,7%. Pozycje 163 nowych środków pochodzą z modelu OSM-REG (mediana błędu 0,048 km) — wachlarz rysuje się z prawdziwej geometrii torów, środek decyduje tylko o zebraniu obszaru."
+   "uwaga": "Publikacja v22 (2026-12-17): w pakiecie podmieniona WYŁĄCZNIE sekcja „rownolegle” — warstwa korytarzowa (32419 torów) zastąpiona warstwą sieciową (37797 torów, cała sieć, pole v z maxspeed OSM); reszta pakietu bajt w bajt bez zmian (regresja: wachlarz Czechowic 107–116 identyczny, tor 116 l=693, v=60). Pakiet i manifest przygotowane lokalnie w hidden_files/publikacja-warstwa-siec — upload na Drive i push lustra GitHub wymagają kart Michala i są organizowane osobno. Przebudowa warstwy torów 2026-12-18 (v2): środki obszarów rozszerzone o wszystkie zlokalizowane posterunki rejestru zał. 2.6 (+299 obszarów, w tym posterunki bez postojów w GTFS); torów 37 797 -> 39 550, regresja zerowa (żadna geometria v22 nie zniknęła). Zamknięta dziura Góra Włodowska (linia 4): 0 -> 12 torów w 1 km, 9 z numerem. Pokrycie zlokalizowanych posterunków rejestru 61,7%. Pozycje 163 nowych środków pochodzą z modelu OSM-REG (mediana błędu 0,048 km) — wachlarz rysuje się z prawdziwej geometrii torów, środek decyduje tylko o zebraniu obszaru. Przebudowa warstwy torów 2026-12-18 (v3, kompletne drogi): kazda droga railway przecinajaca obszar stacji wchodzi w calosci, bez ciecia na granicach obszarow i bez filtrowania do torow bocznych (v2 miala 39 550 pociętych fragmentow). Pokrycie posterunkow geometria warstwy do 100 m: 45,4% -> 97,3%. Głowica wschodnia Katowic: pokrycie toru głównego 61% -> 100%. Pszczyna: 67 drog wachlarza (65 z numerem) zamiast 26; uwaga: w ekstrakcie OSM z 11.12.2026 tor 1 w Pszczynie jest otagowany odcinkami 1a-1m, tor 3 jako 3a-3d/3g, tor 9 jako 9a/9b — tory sa kompletne, odznaki roznia sie od nowszego stanu OSM w Mapply. 447 posterunkow ma wachlarz bez numerow torow w OSM; 70 posterunkow lezy >2 km od geometrii OSM (slabo zmapowane linie, stacje zagraniczne)."
   },
   {
    "data_pobrania": "2026-12-15",
@@ -254,5 +259,5 @@
   "status_godzin_pilota": "Godziny pociągów pilota (EIP 4508, IC 41008 Silesia, IC 41012 Sobieski) zweryfikowane w Portalu Pasażera PLK — rozkład ważny do 12.12.2026."
  },
  "status_magazynu_drive": "AKTYWNY — Google Drive połączony 2026-12-08. Folder „Nawigacja kolejowa — dane aplikacji” utworzony, udostępniony tylko do odczytu przez link; pakiety i manifest wgrane 2026-12-08. Kolektor codziennie o 04:00 (Europe/Warsaw) sprawdza źródła i „wrzutkę”, podmienia przestarzałe pakiety i aktualizuje manifest.",
- "wersja_manifestu": 25
+ "wersja_manifestu": 26
 }
