@@ -1,7 +1,7 @@
 {
  "dokument": "Wykaz Ostrzeżeń Stałych (Dodatek 2) — cała sieć PLK, wszystkie zakłady linii kolejowych",
  "edycja": "ważna 13.12.2026 – 13.03.2027",
- "data_pobrania": "2026-12-12",
+ "data_pobrania": "2026-12-19",
  "zrodla": [
   {
    "kod": "IDDE1",
@@ -13,50 +13,50 @@
   {
    "kod": "IDDE2",
    "iz": "IZ Lublin",
-   "poprawka": "edycja od 13.12.2026",
-   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE2-Dodatek-2-IZ-Lublin-wazny-od-13-XII-2026.pdf",
+   "poprawka": "edycja od 18.12.2026, popr. 3",
+   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE2-Dodatek-2-IZ-Lublin-z-popr-3-od-18-XII-26.pdf",
    "wpisow": 174
   },
   {
    "kod": "IDDE3",
    "iz": "IZ Kraków",
-   "poprawka": "edycja od 13.12.2026, popr. 1",
-   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE3-Dodatek-2-IZ-Krakow-wazny-od-13-XII-26-z-popr-1.pdf",
+   "poprawka": "edycja od 17.12.2026, popr. 3",
+   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE3-Dodatek-2-IZ-Krakow-z-popr-3-od-17-XII-26.pdf",
    "wpisow": 466
   },
   {
    "kod": "IDDE4",
    "iz": "IZ Sosnowiec",
-   "poprawka": "edycja od 13.12.2026 z erratą",
-   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE4-Dodatek-2-IZ-Sosnowiec-wazny-od-13XII-26-z-errata.pdf",
-   "wpisow": 563
+   "poprawka": "edycja od 18.12.2026, popr. 2",
+   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE4-Dodatek-2-IZ-Sosnowiec-z-popr-2-od-18-XII-26.pdf",
+   "wpisow": 565
   },
   {
    "kod": "IDDE5",
    "iz": "IZ Gdańsk (Gdynia)",
-   "poprawka": "edycja od 13.12.2026, popr. 1",
-   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE5-Dodatek-2-IZ-Gdynia-wazny-od-13-XII-26-z-popr-1.pdf",
+   "poprawka": "edycja od 18.12.2026, popr. 2",
+   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE5-Dodatek-2-IZ-Gdynia-z-popr-2-od-18-XII-26.pdf",
    "wpisow": 659
   },
   {
    "kod": "IDDE6",
    "iz": "IZ Wrocław",
-   "poprawka": "edycja od 13.12.2026",
-   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE6-dodatek-2-IZ-Wroclaw-wazny-od-13-XII-2026.pdf",
-   "wpisow": 387
+   "poprawka": "edycja od 18.12.2026, popr. 1",
+   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE6-Dodatek-2-IZ-Wroclaw-z-popr-1-od-18-XII-26.pdf",
+   "wpisow": 386
   },
   {
    "kod": "IDDE7",
    "iz": "IZ Poznań",
-   "poprawka": "edycja od 13.12.2026, popr. 1",
-   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE7-Dodatek-2-IZ-Poznan-wazny-od-13-XII-26-z-popr-1.pdf",
+   "poprawka": "edycja od 18.12.2026, popr. 3",
+   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE7-Dodatek-2-IZ-Poznan-z-popr-3-od-18-XII-26.pdf",
    "wpisow": 438
   },
   {
    "kod": "IDDE8",
    "iz": "IZ Szczecin",
-   "poprawka": "edycja od 13.12.2026, popr. 1",
-   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE8-Dodatek-2-IZ-Szczecin-wazny-od-13-XII-26-z-popr-1.pdf",
+   "poprawka": "edycja od 15.12.2026, popr. 3",
+   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE8-Dodatek-2-IZ-Szczecin-z-popr-3-od-15-XII-26.pdf",
    "wpisow": 147
   }
  ],
@@ -3912,7 +3912,7 @@
    "przyczyna": "ograniczona widoczność czoła pociągu na przejeździe",
    "odcinek": "Wólka Okopska",
    "uwagi": "Nowe!",
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Lublin",
    "kod_iz": "IDDE2"
@@ -3927,7 +3927,7 @@
    "przyczyna": "ograniczona widoczność czoła pociągu na przejeździe",
    "odcinek": "Dorohusk",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "1",
    "vd": false,
    "iz": "IZ Lublin",
    "kod_iz": "IDDE2"
@@ -3942,7 +3942,7 @@
    "przyczyna": "ograniczona widoczność czoła pociągu na przejeździe",
    "odcinek": null,
    "uwagi": "Nowe!",
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Lublin",
    "kod_iz": "IDDE2"
@@ -4527,7 +4527,7 @@
    "przyczyna": "ograniczona widoczność czoła pociągu na przejeździe KOZŁÓW",
    "odcinek": "Dorohusk - Wólka Okopska",
    "uwagi": "Nowe!",
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Lublin",
    "kod_iz": "IDDE2"
@@ -5292,7 +5292,7 @@
    "przyczyna": "ograniczona widoczność czoła pociągu na przejeździe IZ Rzeszów km -",
    "odcinek": "Ocice - Dęba Rozalin",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "3",
    "vd": false,
    "iz": "IZ Lublin",
    "kod_iz": "IDDE2"
@@ -6537,7 +6537,7 @@
    "przyczyna": "pogorszenie stanu elementów toru",
    "odcinek": "Przeworsk",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "(3)",
    "vd": false,
    "iz": "IZ Kraków",
    "kod_iz": "IDDE3"
@@ -9762,7 +9762,7 @@
    "przyczyna": "ograniczona widoczność czoła pociągu na przejeździe",
    "odcinek": "Tarnowiec - Jedlicze",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "(2)",
    "vd": false,
    "iz": "IZ Kraków",
    "kod_iz": "IDDE3"
@@ -13086,13 +13086,13 @@
    "linia": 1,
    "km_od": 208.86,
    "km_do": 232.8,
-   "tor": "1",
+   "tor": "u 1",
    "predkosc_nieparzysty": null,
    "predkosc_parzysty": null,
-   "przyczyna": "Ostrzeżeń na torach Przyczyna ograniczenia 4 - IZ Częstochowa IZ Częstochowa Ograniczenie pobierania prądu do 1000A",
+   "przyczyna": "Ostrzeżeń na torach Przyczyna ograniczenia 4 - IZ Częstochowa IZ Częstochowa O g r a n i c z e n ie po b ie r a n i a p r ą d d o 1 0 0 0 A",
    "odcinek": "Nazwa szlaku lu b post e r u n ku 1 Linia Kłomnice -",
-   "uwagi": "Uwagi 8 dotyczy całkowitego poboru",
-   "nr_zmiany": null,
+   "uwagi": "Uwagi 8 * ) N o w e ! d o t y c z y ca ł k o w i t e g p o b o r u",
+   "nr_zmiany": "ta",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -13101,13 +13101,13 @@
    "linia": 1,
    "km_od": 208.86,
    "km_do": 232.8,
-   "tor": "2",
+   "tor": "u 2",
    "predkosc_nieparzysty": null,
    "predkosc_parzysty": null,
-   "przyczyna": "Ograniczenie pobierania prądu do 1000A",
+   "przyczyna": "O g r a n i c z e n ie po b ie r a n i a p r ą d d o 1 0 0 0 A",
    "odcinek": "Częstochowa",
-   "uwagi": "dotyczy całkowitego poboru",
-   "nr_zmiany": null,
+   "uwagi": "* ) N o w e ! d o t y c z y ca ł k o w i t e g p o b o r u",
+   "nr_zmiany": "ta",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -13977,7 +13977,7 @@
    "przyczyna": "jazda z opuszczonymi pantografami",
    "odcinek": "Dąbrowa Górnicza",
    "uwagi": "*)",
-   "nr_zmiany": null,
+   "nr_zmiany": "1",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -13992,7 +13992,7 @@
    "przyczyna": "jazda z opuszczonymi pantografami - IZ",
    "odcinek": "- Będzin",
    "uwagi": "*)",
-   "nr_zmiany": null,
+   "nr_zmiany": "1",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -14037,7 +14037,7 @@
    "przyczyna": "Jazda obok miejsca robót",
    "odcinek": "Sosnowiec Główny - Katowice Zawodzie",
    "uwagi": "*)",
-   "nr_zmiany": null,
+   "nr_zmiany": "1",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -14052,7 +14052,7 @@
    "przyczyna": "Jazda obok miejsca robót 15",
    "odcinek": null,
    "uwagi": "*)",
-   "nr_zmiany": null,
+   "nr_zmiany": "1",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -14082,7 +14082,7 @@
    "przyczyna": "Układ geometryczny",
    "odcinek": "Zawodzie",
    "uwagi": "*) Linia 138",
-   "nr_zmiany": null,
+   "nr_zmiany": "1",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -14772,7 +14772,7 @@
    "przyczyna": "roboty w torze",
    "odcinek": "Zebrzydowice -",
    "uwagi": "*) Nowe!",
-   "nr_zmiany": null,
+   "nr_zmiany": "1",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -15552,7 +15552,7 @@
    "przyczyna": "Nowo ułożony tor tymczasowa geometria toru.",
    "odcinek": null,
    "uwagi": "*)",
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -15567,7 +15567,7 @@
    "przyczyna": "Nowo ułożony tymczasowa geometria toru",
    "odcinek": "Szobiszowice podg - Gliwice Łabędy",
    "uwagi": "*)",
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -15747,7 +15747,7 @@
    "przyczyna": "Układ geometryczny",
    "odcinek": "Katowice",
    "uwagi": "*)",
-   "nr_zmiany": null,
+   "nr_zmiany": "1",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -16076,7 +16076,7 @@
    "predkosc_parzysty": 50,
    "przyczyna": "4 Roboty w torze",
    "odcinek": "1",
-   "uwagi": "8 *)",
+   "uwagi": "8 *) *)",
    "nr_zmiany": null,
    "vd": false,
    "iz": "IZ Sosnowiec",
@@ -16091,7 +16091,7 @@
    "predkosc_parzysty": null,
    "przyczyna": "Ograniczona widoczność sygnalizatora. Jazda obok miejsca robót.",
    "odcinek": "Kobiór - Pszczyna",
-   "uwagi": "*) Brak powtarzacza ISpF do semafora drogowskazo wego F.",
+   "uwagi": "Brak powtarzacza ISpF do semafora drogowskazo wego F.",
    "nr_zmiany": null,
    "vd": false,
    "iz": "IZ Sosnowiec",
@@ -16174,13 +16174,28 @@
   },
   {
    "linia": 139,
+   "km_od": 67.423,
+   "km_do": 67.863,
+   "tor": "1",
+   "predkosc_nieparzysty": 80,
+   "predkosc_parzysty": null,
+   "przyczyna": "Ograniczona widoczność czoła pociągu na przejeździe",
+   "odcinek": "Wilkowice Bystra",
+   "uwagi": "*) Nowe!",
+   "nr_zmiany": "ta",
+   "vd": false,
+   "iz": "IZ Sosnowiec",
+   "kod_iz": "IDDE4"
+  },
+  {
+   "linia": 139,
    "km_od": 67.859,
    "km_do": 68.4,
    "tor": "na 1",
    "predkosc_nieparzysty": null,
    "predkosc_parzysty": 100,
    "przyczyna": "Brak widoczności czoła pociągu przejeździe",
-   "odcinek": "Wilkowice Bystra Łodygowice",
+   "odcinek": "Łodygowice",
    "uwagi": "*)",
    "nr_zmiany": null,
    "vd": false,
@@ -16392,7 +16407,7 @@
    "przyczyna": "4 Po wymianie/naprawie elementów toru",
    "odcinek": "1",
    "uwagi": "8 *) Nowe!",
-   "nr_zmiany": null,
+   "nr_zmiany": "1",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -20425,9 +20440,24 @@
    "predkosc_nieparzysty": 60,
    "predkosc_parzysty": null,
    "przyczyna": "4 Ograniczona widoczność czoła pociągu na przejeździe",
-   "odcinek": "1 Goleszów - Cieszyn",
+   "odcinek": "1 Goleszów -",
    "uwagi": "8",
    "nr_zmiany": null,
+   "vd": false,
+   "iz": "IZ Sosnowiec",
+   "kod_iz": "IDDE4"
+  },
+  {
+   "linia": 190,
+   "km_od": 34.628,
+   "km_do": 34.96,
+   "tor": "1",
+   "predkosc_nieparzysty": 50,
+   "predkosc_parzysty": null,
+   "przyczyna": "Ograniczona widoczność czoła pociągu na przejeździe",
+   "odcinek": "Cieszyn",
+   "uwagi": "*) Nowe!",
+   "nr_zmiany": "ta",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -24837,7 +24867,7 @@
    "przyczyna": "4 Gdynia - IZ Szczecin MALBORK IZ Gdynia Gdynia - IZ Olsztyn pogorszenie stanu elementów toru",
    "odcinek": "1 Elbląg",
    "uwagi": "8 *)",
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Gdańsk (Gdynia)",
    "kod_iz": "IDDE5"
@@ -26141,8 +26171,8 @@
    "predkosc_parzysty": null,
    "przyczyna": "Ograniczona widoczność czoła pociągu na przejeździe",
    "odcinek": null,
-   "uwagi": null,
-   "nr_zmiany": null,
+   "uwagi": "----------",
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Gdańsk (Gdynia)",
    "kod_iz": "IDDE5"
@@ -26156,8 +26186,8 @@
    "predkosc_parzysty": 60,
    "przyczyna": "Ograniczona widoczność czoła pociągu na przejeździe",
    "odcinek": "Silno - Chojnice",
-   "uwagi": null,
-   "nr_zmiany": null,
+   "uwagi": "----------",
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Gdańsk (Gdynia)",
    "kod_iz": "IDDE5"
@@ -26907,7 +26937,7 @@
    "przyczyna": "Urządzenia srk przystosowane V max.",
    "odcinek": "Somonino -",
    "uwagi": "*)",
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Gdańsk (Gdynia)",
    "kod_iz": "IDDE5"
@@ -26952,7 +26982,7 @@
    "przyczyna": "Urządzenia srk przystosowane V max.",
    "odcinek": null,
    "uwagi": "*)",
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Gdańsk (Gdynia)",
    "kod_iz": "IDDE5"
@@ -26967,7 +26997,7 @@
    "przyczyna": "Przekroczony iloczyn ruchu przejeździe",
    "odcinek": null,
    "uwagi": "*)",
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Gdańsk (Gdynia)",
    "kod_iz": "IDDE5"
@@ -29577,7 +29607,7 @@
    "przyczyna": "IZ Bydgoszcz WRZESZCZ IZ Gdynia IZ Gdynia - PKM Ograniczenie obok miejsca robót",
    "odcinek": "Linia Gdańsk Firoga - Gdańsk Rębiechowo",
    "uwagi": "OSOWA *) Nowe!",
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Gdańsk (Gdynia)",
    "kod_iz": "IDDE5"
@@ -31782,7 +31812,7 @@
    "przyczyna": "pogorszenie stanu podkładów",
    "odcinek": "Goświnowice",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "1",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -32262,7 +32292,7 @@
    "przyczyna": "pogorszenie stanu toru",
    "odcinek": "Bierutów",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -32442,7 +32472,7 @@
    "przyczyna": "4 GŁÓWNY IZ Wrocław pogorszenie stanu toru",
    "odcinek": "1 Linia nr Wrocław Pracze",
    "uwagi": "8 GŁÓWNY",
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -32532,7 +32562,7 @@
    "przyczyna": "pogorszenie stanu toru (tor KGHM)",
    "odcinek": null,
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -32544,23 +32574,8 @@
    "tor": "101",
    "predkosc_nieparzysty": 10,
    "predkosc_parzysty": 10,
-   "przyczyna": "pogorszenie stanu toru (tor KGHM)",
+   "przyczyna": "pogorszenie stanu toru (tor KGHM) pogorszenie stanu",
    "odcinek": "Głogów Wróblin",
-   "uwagi": null,
-   "nr_zmiany": null,
-   "vd": false,
-   "iz": "IZ Wrocław",
-   "kod_iz": "IDDE6"
-  },
-  {
-   "linia": 273,
-   "km_od": 107.224,
-   "km_do": 108.094,
-   "tor": "103",
-   "predkosc_nieparzysty": 10,
-   "predkosc_parzysty": 10,
-   "przyczyna": "-",
-   "odcinek": null,
    "uwagi": null,
    "nr_zmiany": null,
    "vd": false,
@@ -32574,7 +32589,7 @@
    "tor": "104",
    "predkosc_nieparzysty": 10,
    "predkosc_parzysty": 10,
-   "przyczyna": "pogorszenie stanu toru (tor KGHM) - IZ Zielona Vmax P=70 Vmax P=50",
+   "przyczyna": "toru (tor KGHM) pogorszenie stanu toru (tor KGHM) - IZ Zielona Vmax P=70 Vmax P=50",
    "odcinek": "Linia Tor nr 1 Tor nr 1",
    "uwagi": "km/godz. km/godz.",
    "nr_zmiany": null,
@@ -32622,7 +32637,7 @@
    "przyczyna": "pogorszenie stanu toru 16",
    "odcinek": "Wrocław Zachodni",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -32637,7 +32652,7 @@
    "przyczyna": "4 pogorszenie stanu toru",
    "odcinek": "1",
    "uwagi": "8 Linia 751",
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -32652,7 +32667,7 @@
    "przyczyna": "nierówności toru planie i profilu Wrocław - IZ Wałbrzych",
    "odcinek": "Wrocław Zachodni",
    "uwagi": "Linia 751",
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -32967,7 +32982,7 @@
    "przyczyna": "Vmax P=100 IZ Wrocław pogorszenie stanu toru",
    "odcinek": "Tor nr 2 Smardzów Wrocławski",
    "uwagi": "km/godz",
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -33417,7 +33432,7 @@
    "przyczyna": "ograniczona widoczność na przejeździe kat. w km 13,721",
    "odcinek": null,
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -33432,7 +33447,7 @@
    "przyczyna": "ograniczona widoczność na przejeździe kat. w km 13,721",
    "odcinek": "Gierałtów Wykroty - Węgliniec",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -35199,7 +35214,7 @@
    "tor": "1",
    "predkosc_nieparzysty": null,
    "predkosc_parzysty": 20,
-   "przyczyna": "ograniczona widoczność czoła pociągu na przejeździe",
+   "przyczyna": "ograniczona widoczność czoła pociągu na przejeździe brak widoczności czoła pociągu na przejeździe",
    "odcinek": "Lubawka",
    "uwagi": "*) Nowe!",
    "nr_zmiany": null,
@@ -35484,7 +35499,7 @@
    "tor": "w 1",
    "predkosc_nieparzysty": null,
    "predkosc_parzysty": 20,
-   "przyczyna": "brak widoczności na przejeździe km 38,474 OGORZELEC popychającej",
+   "przyczyna": "brak widoczności na przejeździe km 38,474 OGORZELEC",
    "odcinek": null,
    "uwagi": null,
    "nr_zmiany": null,
@@ -35499,7 +35514,7 @@
    "tor": "1",
    "predkosc_nieparzysty": null,
    "predkosc_parzysty": 50,
-   "przyczyna": "IZ Wałbrzych ograniczona widoczność czoła pociągu na przejeździe",
+   "przyczyna": "popychającej IZ Wałbrzych ograniczona widoczność czoła pociągu na przejeździe",
    "odcinek": null,
    "uwagi": "*) Nowe!",
    "nr_zmiany": null,
@@ -35592,7 +35607,7 @@
    "przyczyna": "IZ Wałbrzych ograniczona widoczność na przejeździe w 1,760",
    "odcinek": null,
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -35607,7 +35622,7 @@
    "przyczyna": "ograniczona widoczność na przejeździe w 7,445",
    "odcinek": "Kłodzko Nowe",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -35622,7 +35637,7 @@
    "przyczyna": "ograniczona widoczność na przejeździe w 7,766",
    "odcinek": "podg - Polanica- Zdrój",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -35637,7 +35652,7 @@
    "przyczyna": "ograniczona widoczność na przejeździe w 7,766",
    "odcinek": null,
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -35799,10 +35814,10 @@
    "tor": "1",
    "predkosc_nieparzysty": 20,
    "predkosc_parzysty": null,
-   "przyczyna": "ograniczona widoczność czoła pociagu na przejeździe",
+   "przyczyna": "ograniczona widoczność czoła pociągu na przejeździe brak widoczności czoła pociągu na przejeździe",
    "odcinek": "Duszniki-Zdrój - Kudowa-Zdrój",
    "uwagi": "Nowe!",
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -36279,7 +36294,7 @@
    "tor": "1",
    "predkosc_nieparzysty": null,
    "predkosc_parzysty": 30,
-   "przyczyna": "D w km 8,050 ograniczona widoczność na przejeździe kat. w km 10,121 MYSŁAKOWICE lokomotywy popychającej IZ Wałbrzych 36",
+   "przyczyna": "D w km 8,050 ograniczona widoczność na przejeździe kat. w km 10,121 MYSŁAKOWICE lokomotywy popychającej IZ Wałbrzych Teren DSDiK 36",
    "odcinek": "Lubań - Leśna",
    "uwagi": null,
    "nr_zmiany": null,
@@ -36294,10 +36309,10 @@
    "tor": "1",
    "predkosc_nieparzysty": 20,
    "predkosc_parzysty": null,
-   "przyczyna": "4 ZACHODNIA Teren DSDiK ograniczona widoczność na przejeździe w 0,138",
+   "przyczyna": "4 ZACHODNIA Teren DSDiK ograniczona widoczność na przejeździe w km 0,138 brak widoczności czoła pociągu na przejeździe km 0,138",
    "odcinek": "1 Linia nr",
    "uwagi": "8 ŚLĄSKI *) Nowe!",
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -36777,7 +36792,7 @@
    "przyczyna": "a pogorszenie stanu toru",
    "odcinek": null,
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -36792,7 +36807,7 @@
    "przyczyna": "nierówności toru planie i profilu",
    "odcinek": "Wrocław Zachodni",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -36807,7 +36822,7 @@
    "przyczyna": "pogorszenie stanu toru GĄDÓW - lokomotywy popychającej",
    "odcinek": "Linia nr",
    "uwagi": "Linia 274 POPOWICE",
-   "nr_zmiany": null,
+   "nr_zmiany": "errata",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -38427,7 +38442,7 @@
    "przyczyna": "ograniczona widoczność na przejeździe",
    "odcinek": null,
    "uwagi": "*) Nowe!",
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -38457,7 +38472,7 @@
    "przyczyna": "ograniczona widoczność na przejeździe",
    "odcinek": "Rogoźno Wlkp.",
    "uwagi": "*) Nowe!",
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -38472,7 +38487,7 @@
    "przyczyna": "ograniczona widoczność na przejeździe 11",
    "odcinek": null,
    "uwagi": "*) Nowe!",
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -39462,7 +39477,7 @@
    "przyczyna": "nienormatywna szerokość peronu wyspowego",
    "odcinek": null,
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -39477,7 +39492,7 @@
    "przyczyna": "nienormatywna szerokość peronu wyspowego",
    "odcinek": "Budachów",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -40797,7 +40812,7 @@
    "przyczyna": "ograniczona widoczność na przejeździe",
    "odcinek": "Budzyń - Chodzież",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "3",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -40812,7 +40827,7 @@
    "przyczyna": "ograniczona widoczność na przejeździe Poznań - IZ Szczecin",
    "odcinek": "Chodzież - Dziembówko",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "3",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -42177,7 +42192,7 @@
    "przyczyna": "zaniżone parametry podkładów",
    "odcinek": null,
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -44829,7 +44844,7 @@
    "tor": "1",
    "predkosc_nieparzysty": 50,
    "predkosc_parzysty": 50,
-   "przyczyna": "Pogorszenie stanu elementów toru",
+   "przyczyna": "pogorszenie stanu elementów toru",
    "odcinek": null,
    "uwagi": "*)",
    "nr_zmiany": null,
