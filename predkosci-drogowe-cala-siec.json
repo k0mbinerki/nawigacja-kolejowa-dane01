@@ -1,8 +1,8 @@
 {
- "zrodlo": "Regulamin sieci, załącznik 2.1 „Wykaz maksymalnych prędkości”, data wydruku 08.12.2026, stan na 13.12.2026 (pobrano przez kolektor)",
+ "zrodlo": "Regulamin sieci, załącznik 2.1 „Wykaz maksymalnych prędkości”, data wydruku 17.12.2026, stan na 17.12.2026 (pobrano przez kolektor)",
  "uwaga": "Tor w XLSX: N = tor nieparzysty (mapowany na tor 1), P = tor parzysty (mapowany na tor 2). km_od/km_do znormalizowane (od <= do).",
  "liczba_linii": 780,
- "liczba_odcinkow": 6490,
+ "liczba_odcinkow": 6495,
  "linie": [
   {
    "nr": 1,
@@ -18578,20 +18578,10 @@
     },
     {
      "km_od": 26.12,
-     "km_do": 36.45,
-     "tor": 2,
-     "tor_zrodlo": "P",
-     "vmax_ezt": 120,
-     "vmax_wagony": 120,
-     "vmax_towarowe": 80,
-     "inny_zarzadca": null
-    },
-    {
-     "km_od": 36.45,
      "km_do": 38.65,
      "tor": 2,
      "tor_zrodlo": "P",
-     "vmax_ezt": 140,
+     "vmax_ezt": 120,
      "vmax_wagony": 120,
      "vmax_towarowe": 80,
      "inny_zarzadca": null
@@ -43235,7 +43225,7 @@
      "tor_zrodlo": "N",
      "vmax_ezt": 140,
      "vmax_wagony": 90,
-     "vmax_towarowe": 120,
+     "vmax_towarowe": 90,
      "inny_zarzadca": null
     },
     {
@@ -43305,6 +43295,36 @@
      "tor_zrodlo": "N",
      "vmax_ezt": 100,
      "vmax_wagony": 100,
+     "vmax_towarowe": 100,
+     "inny_zarzadca": null
+    },
+    {
+     "km_od": 171.63,
+     "km_do": 172.08,
+     "tor": 1,
+     "tor_zrodlo": "N",
+     "vmax_ezt": 100,
+     "vmax_wagony": 120,
+     "vmax_towarowe": 100,
+     "inny_zarzadca": null
+    },
+    {
+     "km_od": 171.63,
+     "km_do": 172.08,
+     "tor": 1,
+     "tor_zrodlo": "N",
+     "vmax_ezt": 120,
+     "vmax_wagony": 100,
+     "vmax_towarowe": 100,
+     "inny_zarzadca": null
+    },
+    {
+     "km_od": 171.63,
+     "km_do": 172.08,
+     "tor": 1,
+     "tor_zrodlo": "N",
+     "vmax_ezt": 120,
+     "vmax_wagony": 120,
      "vmax_towarowe": 100,
      "inny_zarzadca": null
     },
@@ -44393,7 +44413,17 @@
      "km_do": 172.08,
      "tor": 2,
      "tor_zrodlo": "P",
-     "vmax_ezt": 100,
+     "vmax_ezt": 120,
+     "vmax_wagony": 120,
+     "vmax_towarowe": 100,
+     "inny_zarzadca": null
+    },
+    {
+     "km_od": 171.63,
+     "km_do": 172.08,
+     "tor": 2,
+     "tor_zrodlo": "P",
+     "vmax_ezt": 120,
      "vmax_wagony": 100,
      "vmax_towarowe": 100,
      "inny_zarzadca": null
@@ -54289,7 +54319,7 @@
      "km_do": 26.0,
      "tor": 1,
      "tor_zrodlo": "N",
-     "vmax_ezt": 140,
+     "vmax_ezt": 120,
      "vmax_wagony": 120,
      "vmax_towarowe": 80,
      "inny_zarzadca": null
@@ -60057,6 +60087,46 @@
      "km_do": 92.71,
      "tor": 1,
      "tor_zrodlo": "N",
+     "vmax_ezt": 70,
+     "vmax_wagony": 70,
+     "vmax_towarowe": 10,
+     "inny_zarzadca": "ZAGR"
+    },
+    {
+     "km_od": 92.655,
+     "km_do": 92.71,
+     "tor": 1,
+     "tor_zrodlo": "N",
+     "vmax_ezt": 10,
+     "vmax_wagony": 10,
+     "vmax_towarowe": 70,
+     "inny_zarzadca": "ZAGR"
+    },
+    {
+     "km_od": 92.655,
+     "km_do": 92.774,
+     "tor": 1,
+     "tor_zrodlo": "N",
+     "vmax_ezt": 70,
+     "vmax_wagony": 70,
+     "vmax_towarowe": 70,
+     "inny_zarzadca": "ZAGR"
+    },
+    {
+     "km_od": 92.655,
+     "km_do": 92.71,
+     "tor": 1,
+     "tor_zrodlo": "N",
+     "vmax_ezt": 70,
+     "vmax_wagony": 10,
+     "vmax_towarowe": 10,
+     "inny_zarzadca": "ZAGR"
+    },
+    {
+     "km_od": 92.655,
+     "km_do": 92.71,
+     "tor": 1,
+     "tor_zrodlo": "N",
      "vmax_ezt": 10,
      "vmax_wagony": 70,
      "vmax_towarowe": 70,
@@ -60077,36 +60147,6 @@
      "km_do": 92.71,
      "tor": 1,
      "tor_zrodlo": "N",
-     "vmax_ezt": 70,
-     "vmax_wagony": 70,
-     "vmax_towarowe": 10,
-     "inny_zarzadca": "ZAGR"
-    },
-    {
-     "km_od": 92.655,
-     "km_do": 92.71,
-     "tor": 1,
-     "tor_zrodlo": "N",
-     "vmax_ezt": 70,
-     "vmax_wagony": 10,
-     "vmax_towarowe": 70,
-     "inny_zarzadca": "ZAGR"
-    },
-    {
-     "km_od": 92.655,
-     "km_do": 92.71,
-     "tor": 1,
-     "tor_zrodlo": "N",
-     "vmax_ezt": 70,
-     "vmax_wagony": 70,
-     "vmax_towarowe": 70,
-     "inny_zarzadca": "ZAGR"
-    },
-    {
-     "km_od": 92.655,
-     "km_do": 92.71,
-     "tor": 1,
-     "tor_zrodlo": "N",
      "vmax_ezt": 10,
      "vmax_wagony": 10,
      "vmax_towarowe": 10,
@@ -60118,16 +60158,6 @@
      "tor": 1,
      "tor_zrodlo": "N",
      "vmax_ezt": 70,
-     "vmax_wagony": 10,
-     "vmax_towarowe": 10,
-     "inny_zarzadca": "ZAGR"
-    },
-    {
-     "km_od": 92.655,
-     "km_do": 92.71,
-     "tor": 1,
-     "tor_zrodlo": "N",
-     "vmax_ezt": 10,
      "vmax_wagony": 10,
      "vmax_towarowe": 70,
      "inny_zarzadca": "ZAGR"
@@ -63122,6 +63152,16 @@
     },
     {
      "km_od": -0.485,
+     "km_do": 3.013,
+     "tor": 2,
+     "tor_zrodlo": "P",
+     "vmax_ezt": 120,
+     "vmax_wagony": 120,
+     "vmax_towarowe": 120,
+     "inny_zarzadca": null
+    },
+    {
+     "km_od": 3.013,
      "km_do": 6.633,
      "tor": 2,
      "tor_zrodlo": "P",
@@ -63148,7 +63188,7 @@
      "vmax_ezt": 100,
      "vmax_wagony": 100,
      "vmax_towarowe": 80,
-     "inny_zarzadca": "KRAJ"
+     "inny_zarzadca": null
     },
     {
      "km_od": 6.633,
@@ -63158,7 +63198,7 @@
      "vmax_ezt": 100,
      "vmax_wagony": 100,
      "vmax_towarowe": 80,
-     "inny_zarzadca": null
+     "inny_zarzadca": "KRAJ"
     },
     {
      "km_od": 6.935,
@@ -67150,6 +67190,16 @@
    "odcinki": [
     {
      "km_od": 200.9,
+     "km_do": 201.984,
+     "tor": 1,
+     "tor_zrodlo": "N",
+     "vmax_ezt": 40,
+     "vmax_wagony": 40,
+     "vmax_towarowe": 40,
+     "inny_zarzadca": "KRAJ"
+    },
+    {
+     "km_od": 201.984,
      "km_do": 202.098,
      "tor": 1,
      "tor_zrodlo": "N",
