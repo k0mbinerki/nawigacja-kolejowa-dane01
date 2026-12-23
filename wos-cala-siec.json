@@ -1,7 +1,7 @@
 {
  "dokument": "Wykaz Ostrzeżeń Stałych (Dodatek 2) — cała sieć PLK, wszystkie zakłady linii kolejowych",
  "edycja": "ważna 13.12.2026 – 13.03.2027",
- "data_pobrania": "2026-12-19",
+ "data_pobrania": "2026-12-23",
  "zrodla": [
   {
    "kod": "IDDE1",
@@ -27,8 +27,8 @@
   {
    "kod": "IDDE4",
    "iz": "IZ Sosnowiec",
-   "poprawka": "edycja od 18.12.2026, popr. 2",
-   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE4-Dodatek-2-IZ-Sosnowiec-z-popr-2-od-18-XII-26.pdf",
+   "poprawka": "edycja od 19.12.2026, popr. 3",
+   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE4-Dodatek-2-IZ-Sosnowiec-z-popr-3-od-19-XII-26.pdf",
    "wpisow": 565
   },
   {
@@ -41,8 +41,8 @@
   {
    "kod": "IDDE6",
    "iz": "IZ Wrocław",
-   "poprawka": "edycja od 18.12.2026, popr. 1",
-   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE6-Dodatek-2-IZ-Wroclaw-z-popr-1-od-18-XII-26.pdf",
+   "poprawka": "edycja od 19.12.2026, popr. 2",
+   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE6-Dodatek-2-IZ-Wroclaw-z-popr-2-od-19-XII-26.pdf",
    "wpisow": 386
   },
   {
@@ -15732,7 +15732,7 @@
    "przyczyna": "Przebudowa elementów infrastruktury pasażerskiej",
    "odcinek": "Katowice Zawodzie",
    "uwagi": "*)",
-   "nr_zmiany": null,
+   "nr_zmiany": "3",
    "vd": false,
    "iz": "IZ Sosnowiec",
    "kod_iz": "IDDE4"
@@ -35997,7 +35997,7 @@
    "przyczyna": "Wałbrzych - DSDiK brak widoczności czoła pociągu",
    "odcinek": null,
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
@@ -36042,7 +36042,7 @@
    "przyczyna": "brak widoczności czoła pociągu",
    "odcinek": null,
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "2",
    "vd": false,
    "iz": "IZ Wrocław",
    "kod_iz": "IDDE6"
