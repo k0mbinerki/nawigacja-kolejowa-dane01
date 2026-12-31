@@ -1,5 +1,5 @@
 {
- "data_przygotowania": "2026-12-30",
+ "data_przygotowania": "2026-12-31",
  "drive": {
   "folder_glowny_id": "1R1JdJtQdPkBT3Ins2OXO0KFT_kzSD0HB",
   "folder_pakiety_id": "1ak0eoYAJF39abrxF5ftRJg_rGKdrlo8_",
@@ -145,18 +145,18 @@
    }
   },
   {
-   "data_pobrania": "2026-12-30",
-   "data_publikacji_do_magazynu": "2026-12-30",
+   "data_pobrania": "2026-12-31",
+   "data_publikacji_do_magazynu": "2026-12-31",
    "drive_file_id": "1XdvolTRWwF9PVlvuyFBTIM-d_o860JsG",
    "drive_link_pobierania": "https://drive.google.com/uc?export=download&id=1XdvolTRWwF9PVlvuyFBTIM-d_o860JsG",
-   "edycja_danych": "ważna 13.12.2026 – 13.03.2027; Warszawa popr. 1 (od 29.12.2026), Lublin popr. 5 (od 01.01.2027), Kraków popr. 5 (od 24.12.2026), Sosnowiec popr. 3, Gdańsk (Gdynia) popr. 3 (od 23.12.2026), Wrocław popr. 4 (od 28.12.2026), Poznań popr. 4 (od 28.12.2026), Szczecin popr. 3",
+   "edycja_danych": "ważna 13.12.2026 – 13.03.2027; Warszawa popr. 1 (od 29.12.2026), Lublin popr. 5 (od 01.01.2027), Kraków popr. 5 (od 24.12.2026), Sosnowiec popr. 3, Gdańsk (Gdynia) popr. 3 (od 23.12.2026), Wrocław popr. 4 (od 28.12.2026), Poznań popr. 5 (od 30.12.2026), Szczecin popr. 3",
    "folder": "pakiety",
    "plik": "wos-cala-siec.json",
    "rodzaj": "WOS (Dodatek 2) — zwolnienia stałe, cała sieć PLK, wszystkie zakłady",
-   "rozmiar_bajtow": 1040082,
-   "sha256": "331d73d099f8f2e3c4abd7ab64a133b2db97832fb2f4f395d7fcaf1c2a9d058b",
+   "rozmiar_bajtow": 1040058,
+   "sha256": "9007141114276a047a1e54632a7457327cbd0275bd5173f75f55818a39b06258",
    "zawartosc": "3 061 wpisów dla 318 linii; per wpis: linia, km od–do, tor, prędkości osobno dla kierunku nieparzystego i parzystego, przyczyna, odcinek, uwagi, flaga vd.",
-   "zrodlo": "Dodatek 2 do WRJ (Wykaz Ostrzeżeń Stałych), portalwos.pl — pliki PDF wszystkich 8 zakładów (IDDE1–IDDE8), edycja ważna 13.12.2026 – 13.03.2027, pobrane 2026-12-30"
+   "zrodlo": "Dodatek 2 do WRJ (Wykaz Ostrzeżeń Stałych), portalwos.pl — pliki PDF wszystkich 8 zakładów (IDDE1–IDDE8), edycja ważna 13.12.2026 – 13.03.2027, pobrane 2026-12-31"
   },
   {
    "data_pobrania": "2026-12-30",
@@ -259,5 +259,5 @@
   "status_godzin_pilota": "Godziny pociągów pilota (EIP 4508, IC 41008 Silesia, IC 41012 Sobieski) zweryfikowane w Portalu Pasażera PLK — rozkład ważny do 12.12.2026."
  },
  "status_magazynu_drive": "AKTYWNY — Google Drive połączony 2026-12-08. Folder „Nawigacja kolejowa — dane aplikacji” utworzony, udostępniony tylko do odczytu przez link; pakiety i manifest wgrane 2026-12-08. Kolektor codziennie o 04:00 (Europe/Warsaw) sprawdza źródła i „wrzutkę”, podmienia przestarzałe pakiety i aktualizuje manifest.",
- "wersja_manifestu": 33
+ "wersja_manifestu": 34
 }
