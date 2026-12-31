@@ -1,7 +1,7 @@
 {
  "dokument": "Wykaz Ostrzeżeń Stałych (Dodatek 2) — cała sieć PLK, wszystkie zakłady linii kolejowych",
  "edycja": "ważna 13.12.2026 – 13.03.2027",
- "data_pobrania": "2026-12-30",
+ "data_pobrania": "2026-12-31",
  "zrodla": [
   {
    "kod": "IDDE1",
@@ -48,8 +48,8 @@
   {
    "kod": "IDDE7",
    "iz": "IZ Poznań",
-   "poprawka": "edycja od 28.12.2026, popr. 4",
-   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE7-Dodatek-2-IZ-Poznan-z-popr-4-od-28-XII-26.pdf",
+   "poprawka": "edycja od 30.12.2026, popr. 5",
+   "url": "https://portalwos.pl/wp-content/uploads/2026/12/IDDE7-Dodatek-2-IZ-Poznan-z-popr-5-od-30-XII-26.pdf",
    "wpisow": 438
   },
   {
@@ -37902,7 +37902,7 @@
    "przyczyna": "ograniczona widoczność na przejeździe",
    "odcinek": "Osusz podg -",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "5",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -37917,7 +37917,7 @@
    "przyczyna": "ograniczona widoczność na przejeździe",
    "odcinek": "Kobylin",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "5",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
@@ -41245,7 +41245,7 @@
    "predkosc_nieparzysty": 50,
    "predkosc_parzysty": null,
    "przyczyna": "ograniczona widoczność na przejściu dla pieszych",
-   "odcinek": "Stęszew - Szreniawa",
+   "odcinek": "Stęszew -",
    "uwagi": null,
    "nr_zmiany": null,
    "vd": false,
@@ -41260,7 +41260,7 @@
    "predkosc_nieparzysty": null,
    "predkosc_parzysty": 60,
    "przyczyna": "ograniczona widoczność na przejściu dla pieszych",
-   "odcinek": "Stęszew - Szreniawa",
+   "odcinek": "Szreniawa",
    "uwagi": null,
    "nr_zmiany": null,
    "vd": false,
@@ -41277,7 +41277,7 @@
    "przyczyna": "ograniczona widoczność na przejściu dla pieszych",
    "odcinek": "Szreniawa - Luboń k. Poznania",
    "uwagi": null,
-   "nr_zmiany": null,
+   "nr_zmiany": "5",
    "vd": false,
    "iz": "IZ Poznań",
    "kod_iz": "IDDE7"
