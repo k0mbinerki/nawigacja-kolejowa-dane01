@@ -1,5 +1,5 @@
 {
- "data_przygotowania": "2026-12-31",
+ "data_przygotowania": "2027-01-01",
  "drive": {
   "folder_glowny_id": "1R1JdJtQdPkBT3Ins2OXO0KFT_kzSD0HB",
   "folder_pakiety_id": "1ak0eoYAJF39abrxF5ftRJg_rGKdrlo8_",
@@ -53,18 +53,18 @@
    "zrodlo": "portalwos.pl — Dodatek 2: IZ Warszawa popr. 3, IZ Lublin popr. 2, IZ Sosnowiec popr. 7"
   },
   {
-   "data_pobrania": "2026-12-30",
-   "data_publikacji_do_magazynu": "2026-12-30",
+   "data_pobrania": "2027-01-01",
+   "data_publikacji_do_magazynu": "2027-01-01",
    "drive_file_id": "1ua3nuquc8f1MOryge0oC03DtDdDyD33C",
    "drive_link_pobierania": "https://drive.google.com/uc?export=download&id=1ua3nuquc8f1MOryge0oC03DtDdDyD33C",
-   "edycja_danych": "feed z 2026-12-30, ważność 2026-12-30 – 2027-01-29",
+   "edycja_danych": "feed z 2027-01-01, ważność 2027-01-01 – 2027-01-31",
    "folder": "pakiety",
    "plik": "rozklady-gtfs-kompakt.json",
    "reprezentacja_drive": {
     "forma": "jeden plik",
     "plik": "rozklady-gtfs-kompakt.json",
-    "rozmiar_bajtow": 7076561,
-    "sha256": "fa047021f3a08ea5bd6deaeac78e3dcc56f6717e456f5ca983bbc0c4ed2b6d15"
+    "rozmiar_bajtow": 6967661,
+    "sha256": "f289209ef2935c37265f080e06d81de13fa6715f31075657601a6407fc178cdf"
    },
    "reprezentacja_github": {
     "forma": "plik w częściach bajtowych (limit rozmiaru pojedynczego zapisu do GitHuba)",
@@ -72,23 +72,23 @@
      {
       "plik": "rozklady-gtfs-kompakt.json.001",
       "rozmiar_bajtow": 4000000,
-      "sha256": "2bf4ac017e880c4a03e1a71d7d5f45a1cda2ae910301690bb0cec0b2e1e3cc12"
+      "sha256": "b60c6650c7eae276027a9dab0e0d1cfe218568ecd42a8a92c93831579bde40a2"
      },
      {
       "plik": "rozklady-gtfs-kompakt.json.002",
-      "rozmiar_bajtow": 3076561,
-      "sha256": "7ee452b1afda25c5b09bc82db9c0156b4a76b42ca39ec63553b469bf9c9903bb"
+      "rozmiar_bajtow": 2967661,
+      "sha256": "0d3399e3127200f1435dc11fa2034f52681744c495f79412aade4081c4f89fd8"
      }
     ],
-    "rozmiar_bajtow_calosci": 7076561,
-    "sha256_calosci": "fa047021f3a08ea5bd6deaeac78e3dcc56f6717e456f5ca983bbc0c4ed2b6d15",
+    "rozmiar_bajtow_calosci": 6967661,
+    "sha256_calosci": "f289209ef2935c37265f080e06d81de13fa6715f31075657601a6407fc178cdf",
     "uwaga": "Aplikacja pobiera części po kolei, łączy je w jeden plik i przed użyciem weryfikuje SHA-256 całości wobec pola sha256_calosci; przy niezgodności zostaje przy wersji wbudowanej."
    },
    "rodzaj": "Rozkłady jazdy — wszystkie pociągi pasażerskie (wersja kompaktowa do aplikacji)",
-   "rozmiar_bajtow": 7076561,
-   "sha256": "fa047021f3a08ea5bd6deaeac78e3dcc56f6717e456f5ca983bbc0c4ed2b6d15",
+   "rozmiar_bajtow": 6967661,
+   "sha256": "f289209ef2935c37265f080e06d81de13fa6715f31075657601a6407fc178cdf",
    "uwaga": "2026-12-09: indeks przebudowany naprawionym budowniczym kolektora (klucze = plk_train_number, stacje location_type=1 z mapowaniem peronów przez parent_station, dokładne czasy co 0,1 min, deduplikacja kursów po sygnaturze) — format zgodny z pierwotnym indeksem z 2026-12-08. Pakiet geometrii tras przebudowany z tego samego feeda i spójny z tym indeksem (dopasowanie sygnatur 100%). 2026-12-21: dołożony kalendarz kursowania wariantów (z calendar / calendar_dates feeda) i deduplikacja SCALONA po unii kalendarzy (decyzja Michala) — wersja rozdzielona po kalendarzu miała 20 490 kursów i 12 666 269 B.",
-   "zawartosc": "8 749 numerów pociągów, 11 507 kursów 3 177 stacji; postoje z godzinami i kilometrażem od stacji początkowej kursu; każdy kurs niesie kalendarz kursowania jako 5. element tablicy kursu (dni kursowania wariantu — aplikacja sama wybiera wariant obowiązujący w dniu jazdy). Warianty o identycznym rozkładzie (przewoźnik, nazwa, przystanki, czasy) SCALONE — kalendarz wariantu jest unią dni kursowania wszystkich jego kursów z feeda.",
+   "zawartosc": "8 731 numerów pociągów, 11 384 kursy, 3 178 stacji; postoje z godzinami i kilometrażem od stacji początkowej kursu; każdy kurs niesie kalendarz kursowania jako 5. element tablicy kursu (dni kursowania wariantu — aplikacja sama wybiera wariant obowiązujący w dniu jazdy). Warianty o identycznym rozkładzie (przewoźnik, nazwa, przystanki, czasy) SCALONE — kalendarz wariantu jest unią dni kursowania wszystkich jego kursów z feeda.",
    "zrodlo": "GTFS „Polish Trains” (mkuran.pl), budowany z PLK Otwarte Dane; 13 przewoźników"
   },
   {
@@ -159,18 +159,18 @@
    "zrodlo": "Dodatek 2 do WRJ (Wykaz Ostrzeżeń Stałych), portalwos.pl — pliki PDF wszystkich 8 zakładów (IDDE1–IDDE8), edycja ważna 13.12.2026 – 13.03.2027, pobrane 2026-12-31"
   },
   {
-   "data_pobrania": "2026-12-30",
-   "data_publikacji_do_magazynu": "2026-12-30",
+   "data_pobrania": "2027-01-01",
+   "data_publikacji_do_magazynu": "2027-01-01",
    "drive_file_id": "12hryceV7NFFmfN1IAEsTR4R4RnfH5arv",
    "drive_link_pobierania": "https://drive.google.com/uc?export=download&id=12hryceV7NFFmfN1IAEsTR4R4RnfH5arv",
-   "edycja_danych": "feed GTFS z 2026-12-30, ważność 2026-12-30 – 2027-01-29",
+   "edycja_danych": "feed GTFS z 2027-01-01, ważność 2027-01-01 – 2027-01-31",
    "folder": "pakiety",
    "plik": "geometria-tras.json",
    "reprezentacja_drive": {
     "forma": "jeden plik",
     "plik": "geometria-tras.json",
-    "rozmiar_bajtow": 5939957,
-    "sha256": "0b8a329db5623b337162d8288e9dca90638be263a91ec982ffc6e49390d9273e"
+    "rozmiar_bajtow": 5909380,
+    "sha256": "14d33ba01ef5104c167b4bb50efeea83a692909958d0aa70ac38313c804ed1f4"
    },
    "reprezentacja_github": {
     "forma": "plik w częściach bajtowych (limit rozmiaru pojedynczego zapisu do GitHuba)",
@@ -178,23 +178,23 @@
      {
       "plik": "geometria-tras.json.001",
       "rozmiar_bajtow": 4000000,
-      "sha256": "e6a93cab7bdb8922ad2dc78e99c0afdb56e2ab8aa4b079a148e9c32dfdd56145"
+      "sha256": "e61e8c13df181b865899c3a0a29582a49dce384a8ef420612dc8afaec9b37450"
      },
      {
       "plik": "geometria-tras.json.002",
-      "rozmiar_bajtow": 1939957,
-      "sha256": "f358fd1b86e67f8daf00044f2f2c180d4a6225fdc72a3afcc3a141a58a0189c0"
+      "rozmiar_bajtow": 1909380,
+      "sha256": "7c94bfca6511ef8c989f0dee4e103aec4c24bf8e690681734c503b47425339fe"
      }
     ],
-    "rozmiar_bajtow_calosci": 5939957,
-    "sha256_calosci": "0b8a329db5623b337162d8288e9dca90638be263a91ec982ffc6e49390d9273e",
+    "rozmiar_bajtow_calosci": 5909380,
+    "sha256_calosci": "14d33ba01ef5104c167b4bb50efeea83a692909958d0aa70ac38313c804ed1f4",
     "uwaga": "Aplikacja pobiera części po kolei, łączy je w jeden plik i przed użyciem weryfikuje SHA-256 całości wobec pola sha256_calosci; przy niezgodności zostaje przy wersji wbudowanej."
    },
    "rodzaj": "Geometria tras — polilinie przebiegu pociągów (kształty GTFS)",
-   "rozmiar_bajtow": 5939957,
-   "sha256": "0b8a329db5623b337162d8288e9dca90638be263a91ec982ffc6e49390d9273e",
-   "uwaga": "Kursy dopasowane do tripów feeda po sygnaturze liczonej tą samą kanoniczną konstrukcją kursów co indeks. Kursy bez kształtu w feedzie (509) aplikacja rysuje odcinkami prostymi między przystankami.",
-   "zawartosc": "2 813 polilinii kształtu (291 664 punktów po uproszczeniu Douglasa-Peuckera tolerancja 60 m); geometrię ma 10 998 z 11 507 kursów (95.6%); przypisanie per numer pociągu i kolejność kursów jak w pakiecie rozklady-gtfs-kompakt.json.",
+   "rozmiar_bajtow": 5909380,
+   "sha256": "14d33ba01ef5104c167b4bb50efeea83a692909958d0aa70ac38313c804ed1f4",
+   "uwaga": "Kursy dopasowane do tripów feeda po sygnaturze liczonej tą samą kanoniczną konstrukcją kursów co indeks. Kursy bez kształtu w feedzie (474) aplikacja rysuje odcinkami prostymi między przystankami.",
+   "zawartosc": "2 798 polilinii kształtu (290 169 punktów po uproszczeniu Douglasa-Peuckera tolerancja 60 m); geometrię ma 10 910 z 11 384 kursów (95,8%); przypisanie per numer pociągu i kolejność kursów jak w pakiecie rozklady-gtfs-kompakt.json.",
    "zrodlo": "GTFS „Polish Trains” (mkuran.pl) — shapes.txt i trips.txt tego samego feeda, z którego zbudowano indeks rozkładów"
   },
   {
@@ -259,5 +259,5 @@
   "status_godzin_pilota": "Godziny pociągów pilota (EIP 4508, IC 41008 Silesia, IC 41012 Sobieski) zweryfikowane w Portalu Pasażera PLK — rozkład ważny do 12.12.2026."
  },
  "status_magazynu_drive": "AKTYWNY — Google Drive połączony 2026-12-08. Folder „Nawigacja kolejowa — dane aplikacji” utworzony, udostępniony tylko do odczytu przez link; pakiety i manifest wgrane 2026-12-08. Kolektor codziennie o 04:00 (Europe/Warsaw) sprawdza źródła i „wrzutkę”, podmienia przestarzałe pakiety i aktualizuje manifest.",
- "wersja_manifestu": 34
+ "wersja_manifestu": 35
 }
